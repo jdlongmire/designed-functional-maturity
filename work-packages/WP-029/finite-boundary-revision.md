@@ -29,3 +29,5 @@ Analytic controls and kinematic formulation only. No numerical sweep, field-equa
 
 ## Follow-on execution
 The [initialization-state control](initialization-state-control.md) records the first executed numerical sweep and tests. Physical admissibility and geometry remain open.
+
+The [causal-depth control](causal-depth-control.md) adds a first primary-evidence-conditioned FLRW bound; full evidence catalog and geometry remain open.
