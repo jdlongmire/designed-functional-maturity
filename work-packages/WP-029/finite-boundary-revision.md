@@ -26,3 +26,6 @@ Prior CMC/York demotion and Family A/B results remain controls; do not claim the
 
 ## Status
 Analytic controls and kinematic formulation only. No numerical sweep, field-equation solution, empirical fit, primary-source citation verification or independent review performed in this revision. The new boundary is an authorized research hypothesis, not a demonstrated physical solution.
+
+## Follow-on execution
+The [initialization-state control](initialization-state-control.md) records the first executed numerical sweep and tests. Physical admissibility and geometry remain open.
