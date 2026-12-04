@@ -1,5 +1,7 @@
 # Designed Functional Maturity (DFM)
 
+> **Day Four scope update (2026-12-04):** [PI-authorized finite-boundary revision](work-packages/WP-029/finite-boundary-revision.md) replaces the fixed full thermal-history payload. Earlier fixed-ratio tests remain historical controls; the hard core is unchanged.
+
 **A Christian methodological-designist research programme for phased supernatural creation, functional initialization, and historical inference.**
 
 Designed Functional Maturity (DFM) begins with the Genesis 1 creation narrative as an actual historical description of God's ordered, supernatural deployment of creation. The creation days describe a real phased rollout in which domains and systems are instantiated, configured, populated, and commissioned into functional operation.

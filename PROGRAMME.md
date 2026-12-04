@@ -1,5 +1,7 @@
 # DFM Research Programme Charter
 
+> **Day Four scope update (2026-12-04):** [PI-authorized finite-boundary revision](work-packages/WP-029/finite-boundary-revision.md) replaces the fixed full thermal-history payload. Earlier fixed-ratio tests remain historical controls; the hard core is unchanged.
+
 ## 1. Programme identity
 
 Designed Functional Maturity (DFM) is a Christian methodological-designist research programme that treats Genesis 1 as an actual historical description of God's ordered, supernatural, phased deployment of creation. It investigates how functionally mature created states are instantiated and commissioned into ordinary operation, and what follows for historical inference when post-deployment laws are extrapolated backward across supernatural initialization boundaries.
