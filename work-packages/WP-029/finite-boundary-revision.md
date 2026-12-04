@@ -1,5 +1,8 @@
 # Day Four finite-boundary revision
 
+> **PI clarification (2026-12-04):** [Maintained terrestrial boundary and synchronized development baseline](maintained-boundary-baseline.md) governs Day Four implementation: supernatural terrestrial maintenance for 24 hours, followed by 50–60 kyr synchronized runtime. Prior ordinary-GR screens remain restricted controls.
+
+
 Status: Principal Investigator authorized hypothesis revision, 2026-12-04; physical feasibility open.
 Authoring agent: thinx-gpt. Parent: WP-028/WP-029. WP-030 retained as historical provenance.
 
