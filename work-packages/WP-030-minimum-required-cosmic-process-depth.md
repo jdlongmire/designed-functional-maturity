@@ -1,5 +1,7 @@
 # WP-030: Minimum Required Cosmic Process Depth
 
+> **PI-authorized revision (2026-12-04):** [Day Four finite-boundary revision](WP-029/finite-boundary-revision.md) governs current research. The former fixed 13.8 Gyr full thermal-history requirement is superseded by independently constrained functionally mature initialization followed by genuine asynchronous development. Prior fixed-payload statements and tests below are retained as historical controls, not current requirements. Historical integrity and anti-fitting constraints remain in force.
+
 **Status:** Superseded — mistaken branch, see WP-029  
 **Parents:** WP-028, WP-029  
 **Superseded by:** WP-029 frozen asynchronous Day 4 hypothesis boundary
