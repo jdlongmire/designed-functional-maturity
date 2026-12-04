@@ -4,7 +4,7 @@
 
 **Status:** Superseded — mistaken branch, see WP-029  
 **Parents:** WP-028, WP-029  
-**Superseded by:** WP-029 frozen asynchronous Day 4 hypothesis boundary
+**Superseded by:** WP-029 finite-boundary revision as governed by the maintained-boundary baseline (2026-12-04)
 
 ## Closure rationale
 

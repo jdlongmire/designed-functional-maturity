@@ -1,7 +1,10 @@
 # WP-029D: Family B2 - Dynamical Khronon / Æther Foliation Screen
 
+
+> **Day Four scope update (2026-12-04):** The maintained-boundary baseline (maintained-boundary-baseline.md) governs Day Four implementation: finite mature initialization, supernatural terrestrial maintenance for 24 hours, then 50-60 kyr synchronized runtime. The fixed 13.8 Gyr payload referenced in this file is superseded; statements retaining it are historical controls, not current requirements.
+
 **Parent:** WP-029C Family B
-**Status:** Active candidate screen
+**Status:** Restricted candidate screen; historical controls retained
 **Predecessor:** CMC/York realization (demoted)
 
 ## Objective
@@ -970,7 +973,7 @@ At this point, repeated attempts to generate the synchronized-lapse ratio throug
 
 The negative B2 results constrain **candidate implementations only**.
 
-They do not reopen the stipulated deployment payload. The asynchronous Day 4 hypothesis retains:
+They do not reopen the stipulated deployment payload. Historical statement (superseded 2026-12-04; the fixed-payload list below is retained as provenance only, not as a current stipulation). The asynchronous Day 4 hypothesis, as then stated, retained:
 
     stable, encapsulated Earth reference domain;
     Delta tau_E ~= one ordinary terrestrial day;
