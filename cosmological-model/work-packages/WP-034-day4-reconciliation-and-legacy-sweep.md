@@ -1,6 +1,6 @@
 # WP-034: Day 4 Reconciliation and Legacy-Framing Sweep
 
-> **Day Four scope update (2026-12-04):** [PI-authorized finite-boundary revision](../../work-packages/WP-029/finite-boundary-revision.md) replaces the fixed full thermal-history payload. Earlier fixed-ratio tests remain historical controls; the hard core is unchanged.
+> **Day Four scope update (2026-12-04):** [PI-authorized finite-boundary revision](../02-model-architecture/finite-boundary-revision.md) replaces the fixed full thermal-history payload. Earlier fixed-ratio tests remain historical controls; the hard core is unchanged.
 
 **Status:** Active — pending Principal Investigator review  
 **Parents:** WP-028, WP-029, WP-033  

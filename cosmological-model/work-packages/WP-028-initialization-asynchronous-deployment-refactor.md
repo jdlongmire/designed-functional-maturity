@@ -1,6 +1,6 @@
 # WP-028: Initialization + Asynchronous Deployment Refactor
 
-> **PI-authorized revision (2026-12-04):** [Day Four finite-boundary revision](../../work-packages/WP-029/finite-boundary-revision.md) governs current research. The former fixed 13.8 Gyr full thermal-history requirement is superseded by independently constrained functionally mature initialization followed by genuine asynchronous development. Prior fixed-payload statements and tests below are retained as historical controls, not current requirements. Historical integrity and anti-fitting constraints remain in force.
+> **PI-authorized revision (2026-12-04):** [Day Four finite-boundary revision](../02-model-architecture/finite-boundary-revision.md) governs current research. The former fixed 13.8 Gyr full thermal-history requirement is superseded by independently constrained functionally mature initialization followed by genuine asynchronous development. Prior fixed-payload statements and tests below are retained as historical controls, not current requirements. Historical integrity and anti-fitting constraints remain in force.
 
 **Status:** Proposed — programme refactor  
 **Scope:** DFM hard-core clarification, LPI temporal-architecture recovery, Day 4 cosmology, historical-integrity rules, and corpus propagation

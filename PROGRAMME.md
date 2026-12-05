@@ -1,6 +1,6 @@
 # DFM Research Programme Charter
 
-> **Day Four scope update (2026-12-04):** [PI-authorized finite-boundary revision](work-packages/WP-029/finite-boundary-revision.md) replaces the fixed full thermal-history payload. Earlier fixed-ratio tests remain historical controls; the hard core is unchanged.
+> **Day Four scope update (2026-12-04):** [PI-authorized finite-boundary revision](cosmological-model/02-model-architecture/finite-boundary-revision.md) replaces the fixed full thermal-history payload. Earlier fixed-ratio tests remain historical controls; the hard core is unchanged.
 
 ## 1. Programme identity
 
