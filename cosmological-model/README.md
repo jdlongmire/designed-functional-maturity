@@ -30,3 +30,7 @@ Canonical research entry point. WP-029 artifacts have been relocated into this s
 - [10-verification-validation/historical-screens](10-verification-validation/historical-screens/README.md)
 
 Governance: [DFM charter](../PROGRAMME.md), [methodology](../work-packages/WP-025-methodological-consolidation-epistemic-rollback-severe-test-architecture.md).
+
+## Work-package governance
+
+[Canonical cosmological work packages](work-packages/README.md). All future cosmology-specific work packages originate here.
