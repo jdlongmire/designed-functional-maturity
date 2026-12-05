@@ -129,6 +129,10 @@ def check_cosmology(root):
     files = wp_files(area)
     out = check_numbers_unique(files) + check_subdirs(area, files) + check_statuses(files) + check_index(area, files)
     for path in files:
+        number = WP_FILE.match(path.name).group(1)
+        for other in wp_files(root / "work-packages"):
+            if WP_FILE.match(other.name).group(1) == number and other.name != path.name:
+                out.append(f"{path}: global WP number collision with {other}")
         legacy = root / "work-packages" / path.name
         if legacy.exists():
             content = legacy.read_text(encoding="utf-8")
