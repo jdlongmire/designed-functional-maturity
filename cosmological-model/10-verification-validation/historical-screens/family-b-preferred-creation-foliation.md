@@ -1,6 +1,6 @@
 # WP-029C: Family B - Preferred Creation Foliation with Covariant Local Physics
 
-> **Day Four scope update (2026-12-04):** [PI-authorized finite-boundary revision](finite-boundary-revision.md) replaces the fixed full thermal-history payload. Earlier fixed-ratio tests remain historical controls; the hard core is unchanged.
+> **Day Four scope update (2026-12-04):** [PI-authorized finite-boundary revision](../../02-model-architecture/finite-boundary-revision.md) replaces the fixed full thermal-history payload. Earlier fixed-ratio tests remain historical controls; the hard core is unchanged.
 
 **Parent:** WP-029
 **Status:** Restricted candidate architecture; early sections are historical controls (see the 2026-12-04 scope banner; the early CMC/York structural-screen verdict is superseded by its later demotion in this file and by PR 85)

@@ -1,6 +1,6 @@
 # Initialization-state control (2026-12-04)
 
-Status: numerical control executed; admissible physical boundary not established. Parent: [finite-boundary revision](finite-boundary-revision.md).
+Status: numerical control executed; admissible physical boundary not established. Parent: [finite-boundary revision](../02-model-architecture/finite-boundary-revision.md).
 
 ## State specification and gates
 Specify a_i, H_i, matter/radiation/vacuum inventories, curvature, elemental composition, entropy and phase-space distributions, stellar and galactic populations, metric and extrinsic curvature, perturbations and radiation distribution. For a flat homogeneous control, H_i is constrained by total density; it is not an independent fitting parameter. General geometry must satisfy Hamiltonian and momentum constraints and conservation. Specify commissioned functions independently of target age; inventory composition, structure, and radiation jointly. No arbitrary event records or target-specific initial states. A scale factor alone is not a maturity measure. A later boundary on a conventional solution is a sensitivity control, not an independently generated DFM state.

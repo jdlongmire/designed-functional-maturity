@@ -1,6 +1,6 @@
 # WP-029B: Family A - Single Deployment Metric Feasibility
 
-> **Day Four scope update (2026-12-04):** [PI-authorized finite-boundary revision](finite-boundary-revision.md) replaces the fixed full thermal-history payload. Earlier fixed-ratio tests remain historical controls; the hard core is unchanged.
+> **Day Four scope update (2026-12-04):** [PI-authorized finite-boundary revision](../../02-model-architecture/finite-boundary-revision.md) replaces the fixed full thermal-history payload. Earlier fixed-ratio tests remain historical controls; the hard core is unchanged.
 
 **Parent:** WP-029
 **Status:** Feasibility model, not DFM conclusion
