@@ -1,7 +1,5 @@
-# Short-time radial evolution control
-Executed locally with SciPy on 2026-12-04; reproduction radial_evolution_control.py. Parent radial-pressure-initial-control.md. No canonical change. Same radiation initial profile. Evolve A=R/r,V=U/r,Q=M/r³,B independently; rho from radial mass constraint, N from Euler EOS, Gamma=R'/B. B evolution dot B=N B U'/R' follows comoving zero-flux momentum equation. Center even parity and gradient/r approximated by first interior value. Outer one-sided derivative is numerical closure only, not physical matching. Short interval t=0..0.05, center-normalized lapse, dimensionless H_initial=1. Independent metric constraint residual Gamma²-1-U²+2M/R evaluated at final time r<=.7; mass constraint imposed, not independent test. 
-n,max residual,min R',min rho,V(.5),A(.5):
-64,1.2602395349503581e-08,1.0452011970798287,0.0986732956749999,0.9503973080926396,1.0484245994383004
-128,3.205317122834117e-09,1.0452014431661492,0.09867329644599422,0.9503972655455869,1.0484245983436142
-256,8.082736702164084e-10,1.045201530060796,0.0986732965940195,0.950397254910336,1.0484245980681342
-Approximately second-order final interior metric residual and pointwise differences. No proof of stability, no full-time residual monitor, no independent energy conservation check, no causal outer boundary validation, no acoustic propagation test. Center and boundary convergence need separate tests. Next independently evolve density via energy equation and compare mass constraint; test acoustic propagation and boundary sensitivity. No cosmological fit or commissioning solution. Numerical choices are verification controls only.
+# Relocated research artifact
+
+[Canonical location](../../cosmological-model/04-computational-implementation/controls/radial-evolution-control.md)
+
+[Original snapshot](https://github.com/jdlongmire/designed-functional-maturity/blob/a15bf09fc398b4795b50086f21dba4f7f256b93e/work-packages/WP-029/radial-evolution-control.md)

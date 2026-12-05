@@ -1,0 +1,9 @@
+# Recovered radial state
+Parent continuous-radial-control.md. Inverse sensitivity only, no canonical change. Actual local SciPy solve_ivp rtol 1e-10 atol 1e-12 using parent state equations. Same-time exterior a_e evaluated r=2; central contrast (a_e/a_c)^3-1; grid 101 radii 0..0.65. t in H0^-1, a_e,a_c,central contrast,min R':
+-0.00000413585,.9999958641545,.9999955205231,1.0308993e-6,.9999955205231
+-.1,.9024688020,.8941455767,.0281864946,.8941455767
+-.3,.7190141060,.6936307823,.1138511492,.6936307823
+-.5,.5427222672,.4985063673,.2903894150,.4985063673
+-.7,.3585915556,.2892229336,.9059082677,.2892229336
+-.8,.2537939718,.1619098035,2.8514518243,.1619098035
+Maximum sampled same-time density contrast equals central contrast on each slice. Reproduce with parent state function (first two outputs), loop over times above, ae=state(t,2)[0], vals=[state(t,r) for r in np.linspace(0,.65,101)], max(ae**3/(a*a*rp)-1 for a,rp,*_ in vals). Extrapolated zero-radius time magnitude T(K)=quad(lambda a:1/sqrt(.315/a+K+.685*a*a),0,1)[0]; center .8753071711656221, exterior .9509854899517175. Common regular dust slice cannot extend to exterior early thermal epoch because central shell reaches zero first; exterior still finite. This is a restriction on this target-selected dust profile, not all LTB or DFM. At 60 kyr commissioning slice density contrast ~1 ppm but expansion gradient already present, not generated during synchronized runtime. No early radiation, no commissioning interface, no remote CMB dipole calculation, no primary verification. Do not treat late finite boundary as permission to discard warranted earlier events. Next reject this profile as complete early-to-late cosmology, retain local diagnostic; investigate independently specified growing-mode profiles or pressure-bearing evolution with common finite boundary. Prior numerical provenance audit remains outstanding.

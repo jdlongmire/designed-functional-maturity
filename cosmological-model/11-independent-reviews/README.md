@@ -1,5 +1,3 @@
 # 11-independent-reviews
 
-- [day4-consolidated-audit.md](../../work-packages/WP-029/day4-consolidated-audit.md)
-
-Legacy artifacts remain immutable at their original paths during staged migration. New work belongs here. See the root migration register.
+- [day4-consolidated-audit.md](day4-consolidated-audit.md)
