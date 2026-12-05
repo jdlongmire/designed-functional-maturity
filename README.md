@@ -119,6 +119,8 @@ See [WP-002](work-packages/WP-002-retrodiction-initialization-radiogenic-inferen
 
 ## Cosmological application
 
+[Dedicated cosmological research area](cosmological-model/README.md) (status, roadmap and categorized WP-029 research).
+
 DFM applies a both-and architecture to cosmology. Functional astronomical maturity need not imply that every observed state was assembled through the full conventional antecedent history inferred from present processes, but neither must every causally rich observation be assigned to direct initialization.
 
 The recovered LPI Day 4 auxiliary proposes that genuine cosmic processes may execute asynchronously relative to the Earth-local creation-day clock and then synchronize into ordinary runtime. This permits mixed explanatory allocation: initialized macrostate plus genuine process history where warranted. The specific physical implementation remains open and is not part of the hard core.
