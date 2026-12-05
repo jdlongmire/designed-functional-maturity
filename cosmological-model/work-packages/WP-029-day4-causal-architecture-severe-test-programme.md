@@ -1,6 +1,6 @@
 # WP-029: Day 4 Causal Architecture and Severe-Test Programme
 
-> **PI-authorized revision (2026-12-04):** [Day Four finite-boundary revision](../../work-packages/WP-029/finite-boundary-revision.md) governs current research. The former fixed 13.8 Gyr full thermal-history requirement is superseded by independently constrained functionally mature initialization followed by genuine asynchronous development. Prior fixed-payload statements and tests below are retained as historical controls, not current requirements. Historical integrity and anti-fitting constraints remain in force.
+> **PI-authorized revision (2026-12-04):** [Day Four finite-boundary revision](../02-model-architecture/finite-boundary-revision.md) governs current research. The former fixed 13.8 Gyr full thermal-history requirement is superseded by independently constrained functionally mature initialization followed by genuine asynchronous development. Prior fixed-payload statements and tests below are retained as historical controls, not current requirements. Historical integrity and anti-fitting constraints remain in force.
 
 **Status:** Active — design  
 **Parent architecture:** WP-028  
@@ -230,7 +230,7 @@ and then identify which observations discriminate among those allocations.
 
 ## First exemplar result
 
-The first controlled competition is recorded in [`WP-029A: SN 1987A Causal Ledger and First Hypothesis Competition`](../../work-packages/WP-029/sn1987a-causal-ledger.md).
+The first controlled competition is recorded in [`WP-029A: SN 1987A Causal Ledger and First Hypothesis Competition`](../09-observational-analysis/sn1987a/sn1987a-causal-ledger.md).
 
 Initial result: no Layer 3 candidate yet earns a severe-test pass. Coupled temporal domains currently provide the strongest architectural representation of the problem, with relativistic proper-time and creation-specific metric/foliation models retained as candidate implementation families. This is a research prioritization, not a DFM conclusion.
 

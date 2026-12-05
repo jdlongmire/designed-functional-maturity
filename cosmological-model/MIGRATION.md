@@ -1,6 +1,6 @@
 # Migration register
 
-Original snapshot a15bf09fc398b4795b50086f21dba4f7f256b93e. 44 artifacts relocated byte-for-byte; legacy pointers retained. Relative links inside relocated documents and cross-corpus references require audit.
+Original snapshot a15bf09fc398b4795b50086f21dba4f7f256b93e. 44 artifacts relocated; 40 are byte-for-byte identical to the original snapshot and 4 differ only by link retargeting (finite-boundary-revision.md, initialization-state-control.md, family-a-single-deployment-metric.md, family-b-preferred-creation-foliation.md); legacy pointers retained. Corrected 2026-12-05 by the independent cosmological migration assurance audit (see migration-assurance-audit.md in this directory). Relative links inside relocated documents and cross-corpus references require audit.
 
 | Original | Destination | Original blob |
 |---|---|---|
