@@ -25,3 +25,6 @@ jobs:
         run: python -m pip install -r cosmological-model/04-computational-implementation/requirements.txt
       - name: Cosmological compatibility tests
         run: python cosmological-model/04-computational-implementation/tests/test_launchers.py
+
+      - name: Cosmological recorded baseline regression
+        run: python cosmological-model/04-computational-implementation/tests/reproduce_baseline.py
