@@ -9,6 +9,6 @@ Canonical home for all cosmology-specific work packages. Preserve globally uniqu
 | [WP-029](WP-029-day4-causal-architecture-severe-test-programme.md) | day4 causal architecture severe test programme | Active |
 | [WP-030](WP-030-minimum-required-cosmic-process-depth.md) | minimum required cosmic process depth | Superseded |
 | [WP-034](WP-034-day4-reconciliation-and-legacy-sweep.md) | day4 reconciliation and legacy sweep | Active |
-| [WP-039](WP-039-causal-propagation-boundary-stability.md) | Causal propagation and boundary stability | Proposed |
+| [WP-039](WP-039-causal-propagation-boundary-stability.md) | Causal propagation and boundary stability | Active |
 
 [WP-028 layered hypothesis registry](WP-028/day4-layered-hypothesis-registry.md)
