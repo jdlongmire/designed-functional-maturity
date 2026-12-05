@@ -28,3 +28,6 @@ jobs:
 
       - name: Cosmological recorded baseline regression
         run: python cosmological-model/04-computational-implementation/tests/reproduce_baseline.py
+
+      - name: Radial solver extraction regression
+        run: python cosmological-model/04-computational-implementation/tests/test_radial_extraction.py
