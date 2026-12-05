@@ -7,4 +7,4 @@
 5. Preregister joint CMB, BAO, distances, growth, lensing and SN1987A tests.
 6. Independent review and publication.
 
-Migration: audit links and code dependencies before physical relocation; preserve historical snapshots and update cross-corpus pointers.
+Migration: physical relocation merged in PR93; post-merge repository checks passed. Compatibility tests and cross-corpus review remain required.

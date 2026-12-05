@@ -1,9 +1,9 @@
 # Designed Functional Maturity (DFM)
 
-> **PI clarification (2026-12-04):** [Maintained terrestrial boundary and synchronized development baseline](work-packages/WP-029/maintained-boundary-baseline.md) governs Day Four implementation: supernatural terrestrial maintenance for 24 hours, followed by 50–60 kyr synchronized runtime. Prior ordinary-GR screens remain restricted controls.
+> **PI clarification (2026-12-04):** [Maintained terrestrial boundary and synchronized development baseline](cosmological-model/02-model-architecture/maintained-boundary-baseline.md) governs Day Four implementation: supernatural terrestrial maintenance for 24 hours, followed by 50–60 kyr synchronized runtime. Prior ordinary-GR screens remain restricted controls.
 
 
-> **Day Four scope update (2026-12-04):** [PI-authorized finite-boundary revision](work-packages/WP-029/finite-boundary-revision.md) replaces the fixed full thermal-history payload. Earlier fixed-ratio tests remain historical controls; the hard core is unchanged.
+> **Day Four scope update (2026-12-04):** [PI-authorized finite-boundary revision](cosmological-model/02-model-architecture/finite-boundary-revision.md) replaces the fixed full thermal-history payload. Earlier fixed-ratio tests remain historical controls; the hard core is unchanged.
 
 **A Christian methodological-designist research programme for phased supernatural creation, functional initialization, and historical inference.**
 
