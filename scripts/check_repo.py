@@ -122,6 +122,23 @@ def check_links(root):
     return out
 
 
+def check_cosmology(root):
+    area = root / "cosmological-model" / "work-packages"
+    if not area.is_dir():
+        return []
+    files = wp_files(area)
+    out = check_numbers_unique(files) + check_subdirs(area, files) + check_statuses(files) + check_index(area, files)
+    for path in files:
+        legacy = root / "work-packages" / path.name
+        if legacy.exists():
+            content = legacy.read_text(encoding="utf-8")
+            if not content.startswith("# Historical work-package pointer"):
+                out.append(f"{legacy}: duplicate canonical work package")
+            if file_status(legacy) != file_status(path):
+                out.append(f"{legacy}: compatibility status differs from canonical status")
+    return out
+
+
 def run_checks(root):
     root = Path(root)
     wp_dir = root / "work-packages"
@@ -132,6 +149,7 @@ def run_checks(root):
         out += check_subdirs(wp_dir, files)
         out += check_statuses(files)
         out += check_index(wp_dir, files)
+    out += check_cosmology(root)
     out += check_links(root)
     return out
 
