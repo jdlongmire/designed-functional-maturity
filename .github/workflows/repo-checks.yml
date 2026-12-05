@@ -34,3 +34,6 @@ jobs:
 
       - name: Acoustic characteristic transport control
         run: python cosmological-model/04-computational-implementation/tests/acoustic_characteristic_control.py
+
+      - name: Initial radial pressure operator regression
+        run: python cosmological-model/04-computational-implementation/tests/radial_pressure_initial_regression.py

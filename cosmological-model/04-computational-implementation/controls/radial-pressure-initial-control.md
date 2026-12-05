@@ -1,5 +1,5 @@
 # Radial pressure initial-slice control
-Actual container Python execution 2026-12-04. Parent pressure-limit-control.md. No new cosmological auxiliary. Reproduced all PR88 finest errors exactly using equivalent code. Initial slice only, not time evolution. G=c=1, Lambda=0, R=r, U=r, rho0=3/(8pi), rho=rho0(1+0.1r²), p=rho/3, 0<=r<=1. M=4pi rho0(r³/3+0.1r^5/5), Gamma²=1+U²-2M/R=1-0.06r^4, B=1/Gamma. N=(rho/rho0)^(-1/4), normalized at center. Mass and metric constraints satisfied analytically. Euler acceleration contribution Gamma² partial_r ln N is inward for this increasing pressure profile. Regular center; outer edge is a sampled slice, not a matched evolution boundary. No full constraint propagation or spatial evolution established.
+Actual container Python execution 2026-12-04. Parent pressure-limit-control.md. No new cosmological auxiliary. Historical run reported exact agreement with PR88; independent reproduction confirms agreement within tolerance, not environment-independent bitwise identity. Initial slice only, not time evolution. G=c=1, Lambda=0, R=r, U=r, rho0=3/(8pi), rho=rho0(1+0.1r²), p=rho/3, 0<=r<=1. M=4pi rho0(r³/3+0.1r^5/5), Gamma²=1+U²-2M/R=1-0.06r^4, B=1/Gamma. N=(rho/rho0)^(-1/4), normalized at center. Mass and metric constraints satisfied analytically. Euler acceleration contribution Gamma² partial_r ln N is inward for this increasing pressure profile. Regular center; outer edge is a sampled slice, not a matched evolution boundary. No full constraint propagation or spatial evolution established.
 Executed reproduction:
 ```python
 import numpy as np
@@ -19,3 +19,5 @@ n, interior lapse derivative error, min Gamma², pressure acceleration error inc
 128,2.2096243552927053e-7,.94,4.157301612683906e-7
 256,5.532598602864258e-8,.94,1.0405253295792116e-7
 Approximately second-order derivative convergence. This verifies a spatial operator against analytic initial data, not PDE convergence. Next evolve R,U,M with rho=M'/(4pi R² R'), lapse from EOS, regular center and causal outer boundary; monitor independent constraints and acoustic propagation. No primary source validation, independent review, empirical fit or commissioning solution. Parameters chosen for numerical verification only.
+
+Executable regression: [PR89 initial operator](../tests/radial_pressure_initial_regression.py).
