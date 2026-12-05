@@ -1,4 +1,5 @@
-# Vacuum-dominated deployment screen
-Restricted analytic control, 2026-12-04. Parent: flrw-junction-screen.md. G=c=1. Minkowski interior, de Sitter exterior H constant, static areal radius 0<R<1/H, ordinary outward normals. Static exterior f=1-H^2 R^2, s=sqrt(f). Flat-slicing cosmic time differs from static time by a radius-dependent offset, so at fixed R dT=dt_s. Interior proper time dt_-=s dt_s. Q=1/s.
-Israel angular junction sigma=(1-s)/(4 pi R). Temporal plus angular junction p=(f'/(2s)+(s-1)/R)/(8 pi)=-(1-s)(2s+1)/(8 pi R s). Hence p/sigma=-1-Q/2, sigma+p=-Q sigma/2<0. NEC, WEC and DEC violated for every nontrivial shell in this restricted orientation and geometry. Benchmark Q=4.9327e12 requires tension/density ~2.46635e12. This is an analytic result, not a general de Sitter or GR impossibility theorem.
-Expansion e-folds N=H Delta T=H Q Delta t_- for static boundary. R=sqrt(1-Q^-2)/H; therefore N R=sqrt(Q^2-1) Delta t_- in geometric units. This links expansion duration, horizon scale and clock ratio; cannot independently fit them. Vacuum enthalpy flux vanishes but surface stress is exotic. Finite exit requires independently specified stress-energy transition, conservation, regular matching and messenger transport. Pure de Sitter does not contain the matter and stellar processes required by DFM; test matter backreaction rather than count test particles as a physical cosmos. No numerical trajectory or empirical fit, no primary literature verification. Demote static ordinary-energy-condition vacuum shell; general dynamical geometries and creation-specific mechanisms remain open.
+# Relocated research artifact
+
+[Canonical location](../../cosmological-model/10-verification-validation/historical-screens/vacuum-deployment-screen.md)
+
+[Original snapshot](https://github.com/jdlongmire/designed-functional-maturity/blob/a15bf09fc398b4795b50086f21dba4f7f256b93e/work-packages/WP-029/vacuum-deployment-screen.md)

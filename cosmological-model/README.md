@@ -1,6 +1,6 @@
 # DFM cosmological model
 
-Canonical research entry point. Existing WP-029 artifacts remain at their original paths during staged migration. New work is organized here.
+Canonical research entry point. WP-029 artifacts have been relocated into this structure; legacy paths provide compatibility pointers. New work is organized here.
 
 - [Status](STATUS.md)
 - [Roadmap](ROADMAP.md)
