@@ -37,3 +37,6 @@ jobs:
 
       - name: Initial radial pressure operator regression
         run: python cosmological-model/04-computational-implementation/tests/radial_pressure_initial_regression.py
+
+      - name: Coupled pressure perturbation control
+        run: python cosmological-model/04-computational-implementation/tests/coupled_pressure_control.py
