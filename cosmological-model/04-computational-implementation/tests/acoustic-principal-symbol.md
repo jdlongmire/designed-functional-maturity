@@ -1,0 +1,3 @@
+# Acoustic principal block control
+
+For U=rV, the pressure-gradient principal coefficient is N G/[3 B (rho+p)], and the density equation velocity-gradient coefficient is N(rho+p)/R'. Their product is N²/(3 B²) because G=R'/B. The frozen two-variable block has eigenvalues ±N/(sqrt(3) B). Test sampled evolved states at three interior radii, relative tolerance 1e-12. This algebraic consistency control is not independent evidence of the full system's hyperbolicity or measured finite-wave speed. A direct numerical propagation diagnostic remains required. Run independently with python tests/acoustic_principal_symbol.py from computational implementation directory; CI integration after parallel PR reconciliation.
