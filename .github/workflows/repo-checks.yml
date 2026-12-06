@@ -40,3 +40,6 @@ jobs:
 
       - name: Coupled pressure perturbation control
         run: python cosmological-model/04-computational-implementation/tests/coupled_pressure_control.py
+
+      - name: Coupled characteristic domain control
+        run: python cosmological-model/04-computational-implementation/tests/coupled_characteristic_domain.py
