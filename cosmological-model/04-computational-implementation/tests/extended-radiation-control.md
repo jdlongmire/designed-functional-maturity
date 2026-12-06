@@ -1,0 +1,3 @@
+# Extended radiation control
+
+Predeclared horizon t=1 (ten times PR103), outer radius 2, grids 200/400/800. Compact initial perturbation reused; inward characteristic can reach center during this interval. Homogeneous exact radiation reference relative error <1e-7. All sampled states finite, density and R' positive. Interior r<=1.5 mass and metric residuals <1e-3 and 1e-4 at finest grid and decrease by factor >4 across fourfold refinement. Pressure work at r=1 Simpson residual <1e-6. These provisional thresholds are fixed before execution. This is a finite-duration center-interaction screen, not general stability or a physical boundary matching test. Failed criteria must be retained and investigated.

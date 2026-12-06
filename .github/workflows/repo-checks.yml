@@ -43,3 +43,6 @@ jobs:
 
       - name: Coupled characteristic domain control
         run: python cosmological-model/04-computational-implementation/tests/coupled_characteristic_domain.py
+
+      - name: Extended radiation evolution control
+        run: python cosmological-model/04-computational-implementation/tests/extended_radiation_control.py
