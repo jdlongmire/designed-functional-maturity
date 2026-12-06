@@ -20,3 +20,11 @@ Gate 1 passed: six canonical controls enumerated and independently reproduced in
 [Radial energy control](../04-computational-implementation/controls/radial-energy-control.md), [maintained boundary baseline](../02-model-architecture/maintained-boundary-baseline.md), [research status](../STATUS.md).
 
 No anomaly-specific fitting. Shared solver extraction must preserve regression outputs. Muse independent review required before advancing.
+
+## EP-01 outcome execution contract (PI authorized 2026-12-06)
+
+WP-039 is the governing package for EP-01, Verified Relativistic Evolution Engine. Preserve all existing gates. Continue through implementation, tests, failure diagnosis, remediation, independent assurance and integration without PI checkpoints for routine PRs. Parallelize independent tasks; CI gates merges only. Stop at verified acceptance, material PI decision, unrecoverable failure, or execution environment limit. Do not advance to Phase 3 without PI review.
+
+Current queue: PR105 extended evolution failed at n=800 (solve_ivp unsuccessful); retain original test and diagnose center/outer instability, report solver message and last time, compare closure and resolution. PR106 principal block requires actual execution and CI integration. Direct wavefront diagnostic, boundary interaction and extended stability remain open. Muse independent review assigned via bridge 2026-12-06. Record negative results and verified commits in this package. No relaxation of thresholds to manufacture a pass.
+
+Future outcome packages: EP-02 admissible mature initialization; EP-03 asynchronous deployment; EP-04 commissioning; EP-05 joint observational testing. These are planning labels, not authorization to begin deployment.
