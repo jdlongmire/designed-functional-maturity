@@ -7,7 +7,7 @@ from radial import evolve
 
 def run(n):
     r,s,fields,d=evolve(n,end=.2,outer=1.,initial=initial)
-    metrics=np.array([fields(y)[5]/(np.sqrt(3)*fields(y)[3]) for y in s.y.T])
+    metrics=np.array([fields(y)[6]/(np.sqrt(3)*fields(y)[3]) for y in s.y.T])
     speed=RegularGridInterpolator((s.t,r),metrics,bounds_error=True)
     edges=[]
     for sign,start in [(-1,.3),(1,.7)]:
