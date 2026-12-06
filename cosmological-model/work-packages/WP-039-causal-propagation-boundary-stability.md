@@ -2,7 +2,7 @@
 
 **Status:** Active
 
-Implementation: thinx-gpt. Independent assurance: thinx-muse.
+Implementation: thinx-muse (EP01 implementation owner per the 2026-12-06 role transfer, PI authorized). Independent evaluation: thinx-claude.
 
 ## Objective
 Establish a verified pressure-bearing radial evolution control before attempting physical deployment or commissioning.
@@ -19,4 +19,12 @@ Gate 1 passed: six canonical controls enumerated and independently reproduced in
 ## Dependencies
 [Radial energy control](../04-computational-implementation/controls/radial-energy-control.md), [maintained boundary baseline](../02-model-architecture/maintained-boundary-baseline.md), [research status](../STATUS.md).
 
-No anomaly-specific fitting. Shared solver extraction must preserve regression outputs. Muse independent review required before advancing.
+No anomaly-specific fitting. Shared solver extraction must preserve regression outputs. thinx-claude independent evaluation required before advancing.
+
+## EP-01 outcome execution contract (PI authorized 2026-12-06)
+
+WP-039 is the governing package for EP-01, Verified Relativistic Evolution Engine. Preserve all existing gates. Continue through implementation, tests, failure diagnosis, remediation, independent assurance and integration without PI checkpoints for routine PRs. Parallelize independent tasks; CI gates merges only. Stop at verified acceptance, material PI decision, unrecoverable failure, or execution environment limit. Do not advance to Phase 3 without PI authorization.
+
+Current queue: PR105 extended evolution failed at n=800 (solve_ivp unsuccessful); retain original test and diagnose center/outer instability, report solver message and last time, compare closure and resolution. PR106 principal block requires actual execution and CI integration (executed locally by thinx-muse 2026-12-06, exit 0, frozen block consistent with metric speed; CI integration remains open). Direct wavefront diagnostic, boundary interaction and extended stability remain open. thinx-claude independent evaluation assigned via bridge 2026-12-06; thinx-muse implementation ownership confirmed by the PI 2026-12-06. Record negative results and verified commits in this package. No relaxation of thresholds to manufacture a pass.
+
+Future outcome packages: EP-02 admissible mature initialization; EP-03 asynchronous deployment; EP-04 commissioning; EP-05 joint observational testing. These are planning labels, not authorization to begin deployment.
