@@ -33,6 +33,25 @@ This directory preserves external source material relevant to the Designed Funct
 | Argument from ignorance | Meyer distinguishes negative criticism of a mechanism from positive evidence for an alternative causal explanation. | Important DFM guardrail: failure of a conventional explanation is not itself positive evidence for DFM. |
 | Explanatory virtues | Beauty, parsimony, explanatory power, evidential support, and heuristic value are discussed. | Useful for explicit multi-criterion model appraisal rather than single-virtue theory selection. |
 
+### Tour, Parker and Jeynes: thermodynamic limits on long chain molecules and the origin of life
+
+- **File:** [2026-12-17-tour-parker-jeynes-thermodynamic-limitations.md](2026-12-17-tour-parker-jeynes-thermodynamic-limitations.md)
+- **Authors:** James M. Tour, M. C. Parker, C. Jeynes
+- **Source type:** Peer-reviewed journal article (open access, CC BY-NC-ND 4.0)
+- **Canonical external source:** https://sciendo.com/article/10.2478/biocosmos-2025-0010 (BioCosmos 1 (2025), pp. 64-71; DOI 10.2478/biocosmos-2025-0010)
+- **Filed:** 2026-12-17
+- **Status:** Source material. Claims require independent verification against primary literature before use as technical evidence.
+
+#### Research entry points
+
+| Topic | Paper contribution | DFM relevance / follow-up |
+|---|---|---|
+| Polymer decay timescale | Proves the decay time constant of an N-unit condensation polymer is closely approximated by tau/N, where tau is the dimer decay constant. | Quantitative natural-sufficiency constraint on prebiotic polymer persistence; assumptions require independent treatment before evidential use. |
+| LUCA information window | Applies the result to polynucleotides, polypeptides and polysaccharides; argues the window for a prebiotic sequence to serve as LUCA's information-bearing code is on the order of days. | Bears on initialization conditions and historical reconstruction for origin-of-life scenarios. |
+| Water paradox and probability paradox | Situates the result among the standing origin-of-life paradoxes the paper names. | Maps onto the DFM treatment of initialization versus reconstruction from a present state. |
+| Origin-of-life chemistry | Primary text for Tour's published polymer-stability argument, previously cited secondhand in the Keating-Meyer index entry. | WP-007 primary-source citation pass: citation of record for this line of argument. |
+| Quantitative geometrical thermodynamics (QGT) | Method frame behind the result (Parker and Jeynes). | Candidate comparator framework only; formalism not settled without independent review. |
+
 ## Use discipline
 
 1. Preserve source transcripts without silently rewriting speaker claims.
