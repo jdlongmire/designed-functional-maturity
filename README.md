@@ -56,6 +56,8 @@ The programme therefore rejects the premise that deep retrodictive time must be 
 
 This is not permission for arbitrary initial conditions. DFM uses a **no-free-lunch rule**: proposed initialization states must be independently constrained by physical coherence, chemistry, function, canonical boundary conditions, and observation.
 
+The [God of the System Thesis](https://github.com/jdlongmire/christian-designism/blob/05069d76c5edd4bea113cbe5f45bc80bb05852a4/01-charter/christian-designism-principles.md#the-god-of-the-system-thesis) gives the theological basis for distinguishing how God establishes a system from how He sustains its ordinary operation. A law describing change from an initial state does not by itself select that state. DFM must still justify any proposed starting conditions and identify observations that would count against them.
+
 ## Hard core
 
 The current DFM hard core is:
