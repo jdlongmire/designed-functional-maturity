@@ -1,6 +1,8 @@
 # WP-040 | Designed Cosmological Organization Hypothesis (DCOH)
 
-**Status** Proposed auxiliary hypothesis, 22 December 2026. No empirical result or change to the DFM hard core.
+**Status:** Proposed
+
+Auxiliary hypothesis, 22 December 2026. No empirical result or change to the DFM hard core.
 
 **Origin** James D. (JD) Longmire, research discussion with thinx-gpt. The investigator proposed unexpectedly organized cosmic structures as signatures of design. The first test below is a proposed operationalization, open to review.
 
