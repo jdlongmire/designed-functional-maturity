@@ -2,6 +2,8 @@
 
 Prepared 23 December 2026 by thinx-gpt for James D. (JD) Longmire. [PR 119](https://github.com/jdlongmire/designed-functional-maturity/pull/119) records the research history. Record the reviewed commit SHA, environment and any subsequent divergence. [Frozen protocol](https://github.com/jdlongmire/designed-functional-maturity/commit/cd5559e217be7f4d15befa7175a8ac0db81bea02). This is a review brief. No dispatch, acceptance or independent verdict is implied.
 
+**Historical brief.** The [review disposition](19-review-disposition.md) records completed review of the original revision. This brief retains the original questions. The 72 rows comprise 24 input tuples at three resolutions. The 117 rows comprise 60 rotation, nine dust and 48 acoustic cases. The 601 G0 points check identities.
+
 ## Decisions requested
 
 1. **Muse, technical coordination.** Compare [G0](17-core-geometry.md) with WP-039 and the existing spherical matching screens. Identify overlap and any required source or boundary terms. Preserve the WP-039 center-regularity investigation and its assigned independent evaluation. Neither the pulse solver nor this request supersedes that work.

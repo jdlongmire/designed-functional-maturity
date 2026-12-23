@@ -1,5 +1,6 @@
 """Evaluate the frozen v1 gates on a fresh run and check the committed record."""
 import json
+from fractions import Fraction
 from pathlib import Path
 import unittest
 
@@ -75,6 +76,10 @@ class Isolated(unittest.TestCase):
 
     def test_g0_midpoint_stress_followup(self):
         # Exploratory cross-check of section 17, not a predeclared gate.
+        r0, h0 = Fraction(3, 2), Fraction(1, 4)
+        s, ds, dds = profile(r0 - 1)
+        exact = -h0**2*(4*r0*s*ds + r0**2*(ds**2 + s*dds))
+        self.assertEqual(exact, Fraction(-3465, 4096))
         f, df, ddf = profile(.5)
         r, H = 1.5, .25
         rho8 = H**2*(3*f*f+2*r*f*df)
