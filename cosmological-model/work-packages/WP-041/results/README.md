@@ -12,6 +12,8 @@ Uniform filled sphere, 912, 7,208 and 57,856 particles. Each resolution uses H i
 
 Particle moments agree with the exact ratio at the stored precision. Density comes from the analytical Jacobian. No torus forms. The orbital control also excludes purely radial production of angular momentum from zero under a central force.
 
-The first test run failed an exact floating-point equality at 1.0000000000000002 versus 1. The test now compares to ten decimal places. All six tests passed after that test-only change. Repeat generation matched byte for byte. Independent replication remains open.
+The first test run failed an exact floating-point equality at 1.0000000000000002 versus 1. The test now compares to ten decimal places. All six tests passed after that test-only change. Repeat generation matched byte for byte. Both reviews reproduced these controls. See the [audit](../19-review-disposition.md).
 
 No gravity, fluid interaction, core, horizon, relativistic propagation or astronomical fit enters the sphere calculation. A stronger claim needs additional dynamics.
+
+The 72 rows cover 24 input tuples on three symmetric grids. Twenty-four rows have t = 0. This checks symmetry and arithmetic without a convergence claim.
