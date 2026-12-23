@@ -23,3 +23,7 @@ python3 -m unittest discover -s simulations -v
 ```
 
 The three symmetric grids test implementation consistency. Their symmetry makes the axis ratio exact up to rounding. They cannot demonstrate fluid convergence. For S4 separately vary time step, spatial resolution and outer closure. Track mass, angular momentum, peak density radius, evacuated volume and constraint errors. Freeze error limits and boundary conditions before inspecting S4 results. Archive nonconvergent cases. Use a comparable nonrotating run for every spinning run.
+
+## Exact method checks, 23 December 2026
+
+The discovery command above also runs [three identifiability tests](simulations/test_identifiability.py). [Worked results](results/identifiability.md) use rational arithmetic and synthetic sets. They add no simulations to the 72 physical-control rows. Before S8, resolve the [physical admissibility question](13-physical-admissibility.md) and specify the [test record](14-discriminating-tests.md).

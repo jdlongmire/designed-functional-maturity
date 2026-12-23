@@ -1,4 +1,4 @@
-# 8. Candidate prediction register, version 0.1
+# 8. Candidate prediction register, version 0.2
 
 Exploratory. Existing anomalies motivated these questions. No sky data have been tested or reserved. No empirical prediction is registered as confirmed.
 
@@ -13,7 +13,24 @@ Exploratory. Existing anomalies motivated these questions. No sky data have been
 | P7 | M8,M9 | Reconstruct the orbit and predict a withheld orbital property | Independent evolution misses that property or loses stability |
 | P8 | M1–M10 | Measure the jointly viable fraction across independent parameter measures | Broad viability contradicts specified narrowness |
 
+## Extension · 23 December 2026
+
+P9–P16 are research questions with conditional tests. The [protocols](14-discriminating-tests.md) specify the extra assumptions. The identifiers preserve the discussion sequence. They do not count independent evidence.
+
+| ID | Claim and dependency | Proposed discriminant | What would count against it |
+|---|---|---|---|
+| P9 | Architectural interdependence, M1 and P8 | Coupled tolerances under a declared parameter measure | A separable model reproduces the allowed region to the frozen tolerance |
+| P10 | Functional robustness, M8–M10 | Retention of joint functions after specified disturbances | Survival below the minimum or unacceptable recovery time |
+| P11 | Generative parsimony, M1–M10 | Shorter total description at competitive held-out accuracy | No required advantage after all inputs and interventions are charged |
+| P12 | Primordial tensor spectrum, M1,M4,M5,M8 | Predict amplitude and shape including transition sources | Reconstructed tensor signal excludes the chosen envelope |
+| P13 | Primordial organization, M1,M10 and P5 | Fixed primordial correlation template and propagated structure | Powered joint data exclude the specified template |
+| P14 | Orientation and chirality, M5,M10 and P1 | Predict handedness independently of axis alignment | Signed asymmetry excluded or reversed after bias controls |
+| P15 | Constant invariance, explicit fixed-coupling law | Differential spectra and clock comparisons at matched scales | Reproducible drift inconsistent with the law |
+| P16 | Cross-domain coherence, M1 and shared generator | Predict a withheld quantity in a second physical domain | Independent fit required or predictive interval missed |
+
 P5 overlaps proposed WP-040 on a separate branch. Use one evidence ledger. P7 starts as reconstruction. P8 tests sensitivity. Neither earns independent observational credit from an input.
+
+P9 uses the same viable set as P8. P13 and P5 share structure data. P14 depends on the P1 axis when that axis is used. P16 may reuse P4 and P6 as a joint test. Keep overlapping likelihoods in one ledger.
 
 ## First prospective comparison
 

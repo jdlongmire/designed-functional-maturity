@@ -24,6 +24,12 @@ The Relativistically Stable Core Hypothesis (RSCH) specifies preservation and in
 10. [Mathematics of the controls](10-mathematical-framework.md)
 11. [Simulation and replication protocol](11-simulation-program.md)
 12. [Primary literature and limits](12-literature-review.md)
+13. [From the three co-primitives to physical predictions](13-physical-admissibility.md)
+14. [Test protocols and falsifiers for P9–P16](14-discriminating-tests.md)
+
+### Research update · 23 December 2026
+
+[Register v0.2](08-predictions.md) adds eight conditional candidates and preserves P1–P8. The priority is deriving a restriction on admissible physical states before fitting observations. [Two exact examples](results/identifiability.md) show why joint viability alone cannot establish parameter dependence and why an unsigned axis cannot establish handedness. These are methodological controls. The cosmological mechanism remains open.
 
 ### Scope and dependencies
 
