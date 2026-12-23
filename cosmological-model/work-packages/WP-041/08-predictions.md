@@ -36,10 +36,10 @@ P9 uses the same viable set as P8. P13 and P5 share structure data. P14 depends 
 
 | ID | Mechanisms | Required output | Adverse outcome |
 |---|---|---|---|
-| P17 Acoustic coherence | M1,M3,M4,M6,M8 | Joint temperature and polarization spectra, peak spacings, relative heights, phases and damping | No common thermal history fits the joint likelihood within frozen limits |
-| P18 Isotropy preservation | M2,M5,M6,M10 | Redshift and temperature maps with observer displacement, velocity and rotation varied | Required geometry exceeds allowed multipoles or violates the spectrum after foreground control |
-| P19 Transition continuity | M2,M3,M6,M8,M9 | Matched data, causal histories, energy and angular momentum ledger and well-posed release | Required discontinuity lacks a declared source or produces inconsistent clocks or signals |
-| P20 Residual survival | M5–M10 | Scale-dependent transfer from early circulation to late signatures across tracers | Survival or attenuation falls outside the predicted band in a powered holdout |
+| P17 | M1,M3,M4,M6,M8 | Acoustic coherence. Joint temperature and polarization spectra, peak spacings, relative heights, phases and damping | No common thermal history fits the joint likelihood within frozen limits |
+| P18 | M2,M5,M6,M10 | Isotropy preservation. Redshift and temperature maps with observer displacement, velocity and rotation varied | Required geometry exceeds allowed multipoles or violates the spectrum after foreground control |
+| P19 | M2,M3,M6,M8,M9 | Transition continuity. Matched data, causal histories, energy and angular momentum ledger and well-posed release | Required discontinuity lacks a declared source or produces inconsistent clocks or signals |
+| P20 | M5–M10 | Residual survival. Scale-dependent transfer from early circulation to late signatures across tracers | Survival or attenuation falls outside the predicted band in a powered holdout |
 
 P17–P19 test reconstruction or feasibility. P20 can become prospective after a transfer calculation and a dated precommitment. P17 and P18 reuse CMB data. P20 must account for shared P1, P2, P12–P14 and P16 evidence. [Remodeling and evidence ledger](16-remodeling.md) · [Metric and test design](17-core-geometry.md)
 
