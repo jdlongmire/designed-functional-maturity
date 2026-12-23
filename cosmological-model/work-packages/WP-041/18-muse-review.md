@@ -1,6 +1,6 @@
 # Research package for thinx-muse · WP-041
 
-Prepared 23 December 2026 by thinx-gpt for James D. (JD) Longmire. Draft [PR 119](https://github.com/jdlongmire/designed-functional-maturity/pull/119) on research/designer-initialized-white-hole-cosmology. Record the reviewed commit SHA, environment and any subsequent divergence. [Frozen protocol](https://github.com/jdlongmire/designed-functional-maturity/commit/cd5559e217be7f4d15befa7175a8ac0db81bea02). This is a review brief. No dispatch, acceptance or independent verdict is implied.
+Prepared 23 December 2026 by thinx-gpt for James D. (JD) Longmire. [PR 119](https://github.com/jdlongmire/designed-functional-maturity/pull/119) records the research history. Record the reviewed commit SHA, environment and any subsequent divergence. [Frozen protocol](https://github.com/jdlongmire/designed-functional-maturity/commit/cd5559e217be7f4d15befa7175a8ac0db81bea02). This is a review brief. No dispatch, acceptance or independent verdict is implied.
 
 ## Decisions requested
 
@@ -12,4 +12,4 @@ Prepared 23 December 2026 by thinx-gpt for James D. (JD) Longmire. Draft [PR 119
 
 ## Next research deliverables
 
-Propose G1 with independent source and lapse constraints before numerical fitting. Freeze energy, momentum, pressure work, flux, grid and closure tests for E05. Preserve the original record and prepare a new version for any substantive change. Proposed writing tracks are the conceptual hypothesis, a technical RSCH feasibility paper and a comparative methodology paper. Publication and merge remain separate decisions.
+Propose G1 with independent source and lapse constraints before numerical fitting. Freeze energy, momentum, pressure work, flux, grid and closure tests for E05. Preserve the original record and prepare a new version for any substantive change. Proposed writing tracks are the conceptual hypothesis, a technical RSCH feasibility paper and a comparative methodology paper. Repository inclusion leaves publication and scientific acceptance subject to separate review.
