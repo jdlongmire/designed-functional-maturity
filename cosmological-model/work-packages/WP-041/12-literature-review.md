@@ -22,3 +22,11 @@ Years below refer to the arXiv postings. These records constrain specific claims
 - Planck Collaboration (2018) [Cosmological parameters](https://arxiv.org/abs/1807.06209). Temperature, polarization and lensing provide a joint benchmark for P16. A comparison must preserve these successes when testing a replacement mechanism.
 
 [Versioned project sources](13-physical-admissibility.md) govern the ontology and status of Global Parsimony. Confidence is high in the reported primary-source claims within their specified models. Transferring them to DIWHC remains an open question.
+
+## Primary sources for P17–P20
+
+- Hu, W. and Sugiyama, N. (1995, preprint) [Small Scale Cosmological Perturbations](https://arxiv.org/abs/astro-ph/9510117). Baryon loading and photon diffusion supply independent acoustic tests.
+- Kogut, A. et al. (2003) [WMAP first year observations, TE polarization](https://arxiv.org/abs/astro-ph/0302213). Temperature-polarization correlations constrain the perturbation history.
+- Alnes, H. and Amarzguioui, M. (2006) [CMB anisotropies seen by an off-center observer](https://arxiv.org/abs/astro-ph/0607334). Observer displacement matters in their spherical example. Their numerical offset bound is model-specific.
+
+Confidence is high in these comparisons within the source models. No citation establishes the viability of G0. Its [metric audit](17-core-geometry.md) and the isolated controls are direct calculations for independent review.

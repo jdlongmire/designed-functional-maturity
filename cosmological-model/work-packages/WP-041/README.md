@@ -26,8 +26,16 @@ The Relativistically Stable Core Hypothesis (RSCH) specifies preservation and in
 12. [Primary literature and limits](12-literature-review.md)
 13. [From the three co-primitives to physical predictions](13-physical-admissibility.md)
 14. [Test protocols and falsifiers for P9–P16](14-discriminating-tests.md)
+15. [Frozen E01–E04 and G0 protocol](15-control-protocol.md)
+16. [Symmetric remodeling, configurations A–G and evidence ledger](16-remodeling.md)
+17. [G0 core geometry and P17–P20 tests](17-core-geometry.md)
+18. [Muse research package and independent review brief](18-muse-review.md)
 
-### Research update · 23 December 2026
+### First geometry and isolated controls · 23 December 2026
+
+[Register v0.3](08-predictions.md) extends the record to P20. A static smooth core and expanding exterior coexist in G0. Normal clocks accumulate equal elapsed times, and the transition violates the tangential null energy condition. This candidate fails as an ordinary clock-separation mechanism. [117 isolated numerical runs](results/isolated.md) tested rotation, pressureless self-gravity, pressure gradients and a rigid inner wall separately. No integrated dynamics or CMB likelihood has been evaluated.
+
+### Earlier research update · 23 December 2026
 
 [Register v0.2](08-predictions.md) adds eight conditional candidates and preserves P1–P8. The priority is deriving a restriction on admissible physical states before fitting observations. [Two exact examples](results/identifiability.md) show why joint viability alone cannot establish parameter dependence and why an unsigned axis cannot establish handedness. These are methodological controls. The cosmological mechanism remains open.
 

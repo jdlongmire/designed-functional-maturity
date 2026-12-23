@@ -27,3 +27,26 @@ The three symmetric grids test implementation consistency. Their symmetry makes 
 ## Exact method checks, 23 December 2026
 
 The discovery command above also runs [three identifiability tests](simulations/test_identifiability.py). [Worked results](results/identifiability.md) use rational arithmetic and synthetic sets. They add no simulations to the 72 physical-control rows. Before S8, resolve the [physical admissibility question](13-physical-admissibility.md) and specify the [test record](14-discriminating-tests.md).
+
+## E-series · Independent mechanism controls
+
+These experiments decompose the earlier S stages. They leave the coupled S4 gate open. The [protocol](15-control-protocol.md) was committed before execution. [Results and errors](results/isolated.md) identify what has been tested.
+
+| ID | Isolated question or next step | Disposition |
+|---|---|---|
+| E01 | Does changing initial spin with radius empty the center? | Executed, folds at high spin |
+| E02 | Can gravity reverse expansion before collapse? | Executed, uniform dust |
+| E03 | Does the pressure gradient converge through a regular-center pulse experiment? | Executed, early gradient and post-reflection field checked |
+| E04 | What load reaches an imposed rigid inner boundary? | Executed, linear pulse only |
+| E05 | Couple gravity, pressure and rotation, test angular momentum and work | Await independent review and conservation protocol |
+| E06 | Evolve transient rotation and dissipation | Require transport law and angular momentum sink |
+| E07 | Propagate radiation and massive messengers | Require paired events and admissible transition |
+| E08 | Generate synthetic sky and joint likelihood | Require thermal and optical evolution |
+
+Run from WP-041 using Python 3.12.16 for byte comparisons. Cross-platform roundoff differences require numerical review. The test suite includes exact archive comparison.
+
+```sh
+python3 simulations/isolated.py > isolated-reproduction.json
+cmp results/isolated.json isolated-reproduction.json
+python3 -m unittest discover -s simulations -v
+```

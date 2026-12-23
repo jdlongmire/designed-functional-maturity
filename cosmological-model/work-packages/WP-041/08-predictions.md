@@ -1,4 +1,4 @@
-# 8. Candidate prediction register, version 0.2
+# 8. Candidate prediction register, version 0.3
 
 Exploratory. Existing anomalies motivated these questions. No sky data have been tested or reserved. No empirical prediction is registered as confirmed.
 
@@ -31,6 +31,17 @@ P9–P16 are research questions with conditional tests. The [protocols](14-discr
 P5 overlaps proposed WP-040 on a separate branch. Use one evidence ledger. P7 starts as reconstruction. P8 tests sensitivity. Neither earns independent observational credit from an input.
 
 P9 uses the same viable set as P8. P13 and P5 share structure data. P14 depends on the P1 axis when that axis is used. P16 may reuse P4 and P6 as a joint test. Keep overlapping likelihoods in one ledger.
+
+## P17–P20 · Remodeling tests, 23 December 2026
+
+| ID | Mechanisms | Required output | Adverse outcome |
+|---|---|---|---|
+| P17 Acoustic coherence | M1,M3,M4,M6,M8 | Joint temperature and polarization spectra, peak spacings, relative heights, phases and damping | No common thermal history fits the joint likelihood within frozen limits |
+| P18 Isotropy preservation | M2,M5,M6,M10 | Redshift and temperature maps with observer displacement, velocity and rotation varied | Required geometry exceeds allowed multipoles or violates the spectrum after foreground control |
+| P19 Transition continuity | M2,M3,M6,M8,M9 | Matched data, causal histories, energy and angular momentum ledger and well-posed release | Required discontinuity lacks a declared source or produces inconsistent clocks or signals |
+| P20 Residual survival | M5–M10 | Scale-dependent transfer from early circulation to late signatures across tracers | Survival or attenuation falls outside the predicted band in a powered holdout |
+
+P17–P19 test reconstruction or feasibility. P20 can become prospective after a transfer calculation and a dated precommitment. P17 and P18 reuse CMB data. P20 must account for shared P1, P2, P12–P14 and P16 evidence. [Remodeling and evidence ledger](16-remodeling.md) · [Metric and test design](17-core-geometry.md)
 
 ## First prospective comparison
 
