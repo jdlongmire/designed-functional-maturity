@@ -33,6 +33,11 @@ The Relativistically Stable Core Hypothesis (RSCH) specifies preservation and in
 19. [Independent review disposition and protocol corrections](19-review-disposition.md)
 20. [G1 analytical clock bound for a restricted thick shell](20-static-shell.md)
 21. [E05 conservation budget for review](21-conservation-draft.md)
+22. [G1 expanding dust shell and two-way pulse timing](22-expanding-shell.md)
+
+### Time-dependent analytical extension · 23 December 2026
+
+Under the assumptions in [section 22](22-expanding-shell.md), pulses emitted 24 hours apart at the center arrive less than 64 hours apart at a comoving dust boundary. The interval includes changing light travel time. This conditional screen limits one event-pairing mechanism. It does not measure the exterior age. Both G1 calculations await independent review.
 
 ### Review disposition · 23 December 2026
 
