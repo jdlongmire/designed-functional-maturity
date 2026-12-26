@@ -9,7 +9,7 @@ James D. (JD) Longmire proposed the Designer-initialized cosmology. A Gemini cri
 | Primary project record | Commitment used here |
 |---|---|
 | [TRT baseline](https://github.com/jdlongmire/triadic-reality-theory/blob/0177dc4a0acaebfb5e3c3b4d187205c14b476c05/README.md) | L₃ is necessary for actualizability. Its sufficiency remains open. I∞ denotes unbounded representability. |
-| [TRT v2 candidate](https://github.com/jdlongmire/triadic-reality-theory-v2/blob/6b6fd0c7fd33c059cb22a0e5864b56185d849e70/README.md) | χ ≡ 𝒜₀(I∞ ∣ L₃). Fundamental action does not presuppose a physical clock, force or motion. |
+| [TRT consolidated home](https://github.com/jdlongmire/triadic-reality-theory) (v2 tree preserved under 04-models/trt2; baseline tag baseline/convergence-2026-12-26) | χ ≡ 𝒜₀(I∞ ∣ L₃). Fundamental action does not presuppose a physical clock, force or motion. |
 | [Logic Realism Theory](https://github.com/jdlongmire/logic-realism-theory/blob/dd6d719a90cac8dfeb262ac96c15d05ba7fdbab0/README.md) | C = L₃(I∞) describes logical admissibility. AΩ = {i ∈ C ∣ A(i) = actual}. Equating AΩ with C would require every admissible configuration to obtain. |
 | [LRT variational issue 005](https://github.com/jdlongmire/logic-realism-theory/blob/dd6d719a90cac8dfeb262ac96c15d05ba7fdbab0/theory/issues/ISSUE_005_Variational_Framework.md) | Justification of Global Parsimony remains open. The optimization below is a WP-041 auxiliary proposal. |
 
