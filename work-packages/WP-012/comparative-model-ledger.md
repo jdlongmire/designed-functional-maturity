@@ -49,7 +49,7 @@ Models compared:
 
 Single-clock naturalism earns strongest rows where traversed time itself is generator: L-01 concordance, L-02 extinct nuclides in cosmic material, L-17 stratigraphic ordering. Open and strained rows cluster at joint closure: water origin, deep inventory, surface-land balance, early escape, Earth-Moon similarity, functional coupling.
 
-DFM earns no row yet at Earned status under ledger rules. Strongest rows are Plausible with named closure work: watery Earth architecture, watery start stated, xenon burden to cosmic account, ordinary decay retention. Load-bearing open rows: L-01 terrestrial concordance generator, L-02 synchronization boundary, L-09 and L-17 Flood mechanics, L-14 Earth-Moon transfer.
+DFM earns no row yet at Earned status under ledger rules. Strongest rows are Plausible with named closure work: watery Earth architecture, watery start stated, xenon burden terrestrial account, ordinary decay retention. Load-bearing open rows: L-01 terrestrial concordance generator, L-02 synchronization boundary, L-09 and L-17 Flood mechanics, L-14 Earth-Moon transfer.
 
 Ledger verdict: naturalism leads on historical isotope generation; Biblical Christian Designism states watery start directly, amounts not yet derived; neither model closes joint account. Public claim discipline follows row status, not programme preference.
 
