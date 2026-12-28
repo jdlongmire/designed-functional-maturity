@@ -103,6 +103,15 @@ DFM expectation: initial water budget plus crustal architecture stores Flood cap
 Status: Open burden for DFM.
 Discriminator: pre-Flood relief, basin volume, heat, and sediment mass balance in one model.
 
+### W-011 Escape to space
+
+Observation: modern hydrogen escape near 3 kilograms per second equals about 27 kilograms per second water equivalent, about 8.5 x 10^8 kilograms per year. At modern rate over 4.54 billion years, loss equals about 0.28 percent of present ocean. Over 6,000 years, loss is negligible for inventory.
+Naturalistic account: early hydrodynamic escape, impact erosion, and pre-oxidation hydrogen escape removed far more. Isotope and noble-gas models estimate total loss from 0.13 to 2 present oceans; one deuterium model permits initial oceans 2 to 3 times present volume.
+Strain: early loss large enough to fractionate xenon and deuterium, retention large enough to preserve ocean, exposed land, and deep reservoirs. Initial budget must include lost inventory.
+DFM expectation: Day 4 cosmic deployment carries early escape history in cosmic domain; terrestrial initial budget includes present reservoirs plus post-deployment escape, with heliosphere and atmosphere limiting modern loss.
+Status: Strained for single-clock naturalism; coherent under synchronization boundary.
+Discriminator: joint deuterium, xenon, nitrogen, and water inventory under one escape history.
+
 ## Programme consequence
 
 1. Strongest public claim: Earth water inventory, distribution, retention, and functional coupling form quantitative anomaly for metaphysical naturalism and expected initial condition under DFM.
