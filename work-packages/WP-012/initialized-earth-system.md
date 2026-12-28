@@ -272,3 +272,7 @@ Priority discriminators:
 ## Flood component repository
 
 Global catastrophic Flood component lives in jdlongmire/global-flood-hydrotectonic-model, geology line of record for Biblical Christian Designism. Hydraulic collapse mechanism, energy partitioning work, and open issues I-0001 to I-0005 sit there; initialized Earth-system note consumes that model rather than duplicating mechanism.
+
+## Advisor revision 2026-12-28
+
+Corrections E1 to E5 applied. Deep water wording corrected: evidence of locally hydrated transition zone, global amount debated, capacity is not inventory; expectation after finding without amount counts as accommodation, not prediction. Integrated decay heat corrected to about 6 x 10^30 joules over 4.54 billion years under standard bulk silicate Earth inventory, order-of-magnitude. Finely tuned retained only as JD formulation with definition stated; programme term functionally specified used where sensitivity range uncomputed. Pangea burden added: collision belts with folded fossil-bearing strata require account before breakup. Terrestrial interval stated 50,000 to 60,000 years throughout.

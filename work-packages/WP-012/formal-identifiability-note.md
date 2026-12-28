@@ -222,7 +222,7 @@ Priority tests, ordered by discrimination value:
 - A specification rule with held-out predictive content remains unformulated.
 - Full covariance treatment for real multi-system datasets remains to be executed.
 - Primary-source objection register remains the evidence base for anomaly claims.
-- Advisor verification of the formal note remains pending.
+- Canonical repository filing of WP-012 activation and formal note remains a separate programme action.
 
 ## References to corpus
 
@@ -238,3 +238,7 @@ Priority tests, ordered by discrimination value:
 - Radiometric concordance Bayesian pilot, DFM and uniformitarian timescale model comparison.
 - Longmire, What If Radiometric Daughter Products Are Part of the Design, oddXian, 2026-12-06.
 - Longmire, Were the Rocks Born Old, oddXian.
+
+## Advisor revision 2026-12-28
+
+Corrections F1 to F5 applied. Held-out criterion tightened: prediction must exceed single-coordinate curve implication and must not be predicted equally well by elapsed time; renamed age fitted to one system predicting others no longer passes. Outcome C cost stated: latent-time necessity substantially weakens orderly-marker auxiliary and requires reconsideration of concordance role, per parent Work Package 012. Screening closes indirect age inputs, stratigraphic proxies with assigned ages and decay constants calibrated against another system; without independent repair defined as repair introducing parameter fitted from concordance data. Ordinary elapsed time control run through eight criteria required in next revision. Isotope ratios alone limited to daughter-parent ratio set; deviation structure and retrodictive duration spread across samples can separate models statistically; extinct nuclides fall outside formalism, parent absent. Parameter threshold unified, counted across all samples.

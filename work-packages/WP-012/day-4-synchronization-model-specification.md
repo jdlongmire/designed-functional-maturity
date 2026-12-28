@@ -150,3 +150,7 @@ Age-surrogate rule from WP-012 applies: fitted synchronization parameter renamed
 Permitted claim: Day 4 asynchronous deployment accounts for extraterrestrial retrodictive history as genuine cosmic process while preserving terrestrial historical chronology and finely tuned initial watery Earth.
 
 Not yet permitted claim: synchronization model empirically explains concordance or extinct-nuclide ordering better than single-clock history. Discriminator and held-out prediction remain open.
+
+## Advisor revision 2026-12-28
+
+Corrections S2, S4, S5, S6, S7 applied; S1 and S3 held for JD ruling. Transfer operator discipline required: one operator all isotope systems, conserved element by element, fixed from non-age evidence such as oxygen, chromium, titanium isotopes, parameters counted and frozen before age comparison. Conventional chronology premise corrected: extraterrestrial anchor fits planetary age, terrestrial minerals dated from own decay constants; Day 4 deployment does not by itself explain terrestrial concordance, ash beds hard case. Boundary requirements extended: initial cosmic state, Earth location and protection, mass momentum element conservation, operator order relative to Days 1 to 3. Permitted claim replaced: Day 4 asynchronous deployment is proposed auxiliary under which extraterrestrial retrodictive history could be genuine cosmic process; boundary, transfer, duration not yet derived. Discriminators require predicted values.

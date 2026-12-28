@@ -133,3 +133,7 @@ Heterogeneity challenges precision. Magnesium-isotope work argues initial alumin
 - Gounelle and Meibom, origin of iron-60 and other short-lived radionuclides review.
 - Wasserburg, Busso, Gallino, and Nollett, astrophysical site of solar-system origin inferred from extinct radionuclides.
 - DFM WP-012 formal identifiability note, version 0.1, 2026-12-28.
+
+## Advisor revision 2026-12-28
+
+Corrections X1 to X7 applied, terrestrial decision held open. Silver-107/silver-109 variation in iron meteorites runs 1.09 to 9.2, eightfold; smallness argument withdrawn, functional necessity argument restated on correlation structure. Terrestrial record added: Isua tungsten-182 excesses to about 21 parts per million, neodymium-142 anomalies about -10 to +15 parts per million, mantle xenon-129 excess, samarium-146 added to system list. Routes added: inherited correlations mixed before object formation; live parents below canonical abundance requires ruling. Extinction requirement set from detection limit, illustrative 10^-14 gives about 32 half-lives. Live iron-60 influxes and plutonium-244 in deep-sea deposits listed as open burden. Chondrule lead-lead versus aluminum-magnesium disagreement and reconciliation literature both reported. Iron-60 remaining fraction 0.9843.
