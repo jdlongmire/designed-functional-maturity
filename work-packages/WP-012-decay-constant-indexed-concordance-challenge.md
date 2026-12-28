@@ -196,6 +196,8 @@ Remaining work: advisor verification, extinct-nuclide and non-heat-system severe
 
 Initialized Earth-system research note filed at [WP-012/initialized-earth-system.md](WP-012/initialized-earth-system.md): finely tuned initial watery Earth, Genesis 1:9 geo-thermal initialization, Pangea production, Day 4 heliosphere initialization, and Flood reorganization. Massive subducted water is an expected result of Pangea initialization plus catastrophic Flood subduction.
 
+Extinct-nuclide severe test version 0.1 filed at [WP-012/extinct-nuclide-severe-test.md](WP-012/extinct-nuclide-severe-test.md). Verdict: extinct nuclides support traversed decay in cosmic or precursor history, burden pure terrestrial functional initialization, and make Day 4 asynchronous deployment load-bearing for cosmic isotope history.
+
 ## Re-entry criterion (adopted 2026-10-06)
 
 Triggers. WP-012 moves from Deferred to Active when the first of these occurs:
