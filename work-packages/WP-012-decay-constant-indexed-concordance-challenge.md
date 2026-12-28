@@ -198,6 +198,8 @@ Initialized Earth-system research note filed at [WP-012/initialized-earth-system
 
 Extinct-nuclide severe test version 0.1 filed at [WP-012/extinct-nuclide-severe-test.md](WP-012/extinct-nuclide-severe-test.md). Verdict: extinct nuclides support traversed decay in cosmic or precursor history, burden pure terrestrial functional initialization, and make Day 4 asynchronous deployment load-bearing for cosmic isotope history.
 
+Day 4 synchronization model specification version 0.1 filed at [WP-012/day-4-synchronization-model-specification.md](WP-012/day-4-synchronization-model-specification.md). Cosmic retrodictive duration and terrestrial historical duration are distinct variables joined at a synchronization boundary; extraterrestrial evidence assignment, material transfer, Earth-Moon tungsten account, discriminators, and claim discipline are specified.
+
 ## Re-entry criterion (adopted 2026-10-06)
 
 Triggers. WP-012 moves from Deferred to Active when the first of these occurs:
