@@ -200,7 +200,7 @@ Extinct-nuclide severe test version 0.1 filed at [WP-012/extinct-nuclide-severe-
 
 Day 4 synchronization model specification version 0.1 filed at [WP-012/day-4-synchronization-model-specification.md](WP-012/day-4-synchronization-model-specification.md). Cosmic retrodictive duration and terrestrial historical duration are distinct variables joined at a synchronization boundary; extraterrestrial evidence assignment, material transfer, Earth-Moon tungsten account, discriminators, and claim discipline are specified.
 
-Water-budget anomaly register version 0.1 filed at [WP-012/water-budget-anomaly-register.md](WP-012/water-budget-anomaly-register.md). Ten entries cover delivery, isotope fingerprint, retention, surface-land balance, deep inventory, net flux, heterogeneity, basalt chemistry, functional coupling, and Flood reservoir capacity.
+Water-budget anomaly register version 0.1 filed at [WP-012/water-budget-anomaly-register.md](WP-012/water-budget-anomaly-register.md). Eleven entries cover delivery, isotope fingerprint, retention, surface-land balance, deep inventory, net flux, heterogeneity, basalt chemistry, functional coupling, Flood reservoir capacity, and escape to space.
 
 ## Re-entry criterion (adopted 2026-10-06)
 
