@@ -53,19 +53,19 @@ Heterogeneity in initial ratio is a live scientific dispute and limits chronomet
 
 Short-lived radionuclide presence is inferred from daughter excesses correlating with parent-element abundance in cogenetic minerals. Calcium-aluminum-rich inclusions carry the oldest lead-lead ages and anchor initial-ratio estimates, with later systems tied through shared objects and chronology.
 
-## 3. Biblical-chronology decay arithmetic
+## 3. Terrestrial-chronology decay arithmetic
 
-Fraction of live parent remaining after 6,000 years at ordinary decay rates:
+JD model terrestrial age is 50,000 to 60,000 years. Fraction of live parent remaining after 60,000 years, the upper bound, at ordinary decay rates:
 
 | Parent | Remaining fraction |
 |---|---:|
-| Aluminum-26 | 0.9942 |
-| Iron-60 | 0.9984 |
-| Manganese-53 | 0.9989 |
-| Palladium-107 | 0.9994 |
-| Hafnium-182 | 0.9995 |
-| Iodine-129 | 0.9997 |
-| Plutonium-244 | 0.99995 |
+| Aluminum-26 | 0.9436 |
+| Iron-60 | 0.9842 |
+| Manganese-53 | 0.9888 |
+| Palladium-107 | 0.9936 |
+| Hafnium-182 | 0.9953 |
+| Iodine-129 | 0.9974 |
+| Plutonium-244 | 0.9995 |
 
 Consequence: live extinct parents initialized at canonical early-solar-system ratios during terrestrial creation week would still be present at nearly full strength. Aluminum-26 at canonical ratio in rocky material would also carry major heat production. Present absence therefore excludes simple live-parent terrestrial initialization at canonical abundance, absent a separate removal or decay regime.
 
@@ -77,7 +77,7 @@ Reduction by a factor of about 1,000 requires ten half-lives: about 7 million ye
 
 Status: rejected at canonical abundance.
 
-Ordinary decay over biblical chronology leaves parents almost untouched. Accelerated decay could remove parents, but accelerated decay is declined auxiliary A-002 and carries heat and radiation burdens. Selective acceleration only for extinct parents would require independent mechanism and differential-rate accounting.
+Ordinary decay over 50,000 to 60,000 terrestrial years leaves parents largely untouched. Accelerated decay could remove parents, but accelerated decay is declined auxiliary A-002 and carries heat and radiation burdens. Selective acceleration only for extinct parents would require independent mechanism and differential-rate accounting.
 
 ### Route B: daughter correlations initialized directly
 

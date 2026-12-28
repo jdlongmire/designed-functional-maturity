@@ -51,7 +51,7 @@ Day 4 specialization:
 S_C(final) = F_L^{T_C}(S_C(initial))
 S_E(Day 4) = G_4(Phi_4, L, B_4, S_E(Day 3), M(S_C))
 T_C >> 1 terrestrial day
-T_H remains biblical historical duration
+T_H remains terrestrial historical duration, 50,000 to 60,000 years in JD model
 ```
 
 F_L is ordinary evolution under created regularities. G_4 is divine deployment act. Deployment need not equal ordinary evolution compressed into terrestrial time.
