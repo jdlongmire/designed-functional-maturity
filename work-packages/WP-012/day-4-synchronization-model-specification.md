@@ -32,7 +32,7 @@ Guardrails:
 |---|---|
 | T_H | Terrestrial historical duration since creation week |
 | T_R | Retrodictive duration inferred under stated rate regime |
-| T_C | Cosmic proper duration elapsed before the Day 3 partition; Earth material leaves this clock at Day 3 |
+| T_C | Cosmic proper duration no cosmic clock until Day 4, Days 1 to 3 standard terrestrial |
 | S_E | Terrestrial state: water, heat, crust, isotope reservoirs |
 | S_C | Cosmic state: stars, solar system bodies, meteorite parent bodies, Moon |
 | B | Synchronization boundary between cosmic deployment and terrestrial ordinary operation |
@@ -157,7 +157,7 @@ Corrections S2, S4, S5, S6, S7 applied; S1 and S3 ruled by JD 2026-12-28. Transf
 
 ## JD ruling 2026-12-28: inheritance before Day 3
 
-Terrestrial extinct-nuclide signals inherit before Day 3. Earth assembled during Days 1 to 3 from cosmically processed inventory carrying tungsten, neodymium, xenon, and related daughter signatures; maintained boundary intact during Day 4; no Day 4 material transfer into existing crust, seas, mantle, core. Transfer operator order fixed before Day 3 reservoir partition. Xenon split assignment: cosmic escape history inherited in material, terrestrial atmospheric evolution after boundary accounted inside terrestrial model across 50,000 to 60,000 years, Flood atmosphere reset candidate mechanism, quantitative xenon account owed. Cosmic duration is stipulated from retrodictive coordinate accounting item under gatekeeper symmetry.
+Terrestrial extinct-nuclide signals inherit before Day 3. Earth assembled during Days 1 to 3 from inventory bearing inherited signatures, initial specification accounting owed carrying tungsten, neodymium, xenon, and related daughter signatures; maintained boundary intact during Day 4; no Day 4 material transfer into existing crust, seas, mantle, core. Transfer operator order fixed before Day 3 reservoir partition. Xenon split assignment: cosmic escape history inherited in material, terrestrial atmospheric evolution after boundary accounted inside terrestrial model across 50,000 to 60,000 years, Flood atmosphere reset candidate mechanism, quantitative xenon account owed. Cosmic duration is stipulated from retrodictive coordinate accounting item under gatekeeper symmetry.
 
 Cosmic duration scope ruled JD 2026-12-28: stated cosmic-domain duration. Meteorite and lunar ages assigned Day 4 per JD ruling 2026-12-28, heavens appointed cosmic deployment, intervals sum about 4.57 billion years covers pre-Day 3 interval only, one continuous cosmic clock, Earth material leaving it at Day 3. Stipulation cost: cosmic duration set from retrodictive coordinate by stipulation, earns no concordance credit until independently constrained. Day 4 duration named open accounting item. Maintained-boundary baseline independently-constrained rule not amended.
 
@@ -167,4 +167,4 @@ Repository index entry, JD 2026-12-28: active research around potential white ho
 
 Open pending JD ruling: meteorite and lunar ages before Day 3 or Day 4, timing explicitly open, cosmic domain either way, discriminator interval sum about 4.57 billion years. Cosmic clock before Day 1 or alongside Days 1 and 2 explicitly open, discriminator baseline and WP-013 auxiliary status. Hard-core item HC-3 WP-013 applies: six ordinary terrestrial days for Earth. Flood repository contains both ocean basin positions. Wet regions near created slabs water origin open.
 
-JD ruling 2026-12-28: Assign meteorite and lunar ages to Day 4. Terrestrial inheritance before Day 3 unchanged. Hard core six ordinary terrestrial days unchanged. Day 4 duration open accounting item, assignment prices nothing, no concordance credit until independently constrained. Cosmic clock before Day 1 or alongside Days 1 and 2 remains explicitly open pending JD ruling.
+JD ruling 2026-12-28: Assign meteorite and lunar ages to Day 4. Terrestrial inheritance before Day 3 unchanged. Hard core six ordinary terrestrial days unchanged. Day 4 duration open accounting item, assignment prices nothing, no concordance credit until independently constrained. Cosmic clock timing ruled: none until Day 4.
