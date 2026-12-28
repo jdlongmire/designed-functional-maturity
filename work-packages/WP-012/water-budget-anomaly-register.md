@@ -9,7 +9,7 @@ Attribution: Human-Curated, AI-Enabled
 
 Watery Earth is not an anomaly because naturalism lacks any model. Watery Earth joint closure is open accounting because delivery, retention, inventory, distribution, surface-land balance, isotope fingerprints, and functional coupling must close at once. Designed Functional Maturity treats water as initial architecture: Genesis 1:2 waters present, Genesis 1:6-8 waters separated, Genesis 1:9 waters gathered and dry land produced, Flood later reorganizing reservoirs.
 
-Status labels: Open, Strained, Coherent, Discriminating.
+Status labels: Open and Strained as defined in the comparative model ledger. Coherent: compatible with the model, no explanatory credit. Discriminating: a stated result would separate the two models.
 
 ## Register
 
@@ -36,7 +36,7 @@ Discriminator: reservoir-specific hydrogen isotope mapping against slab geometry
 Observation: magma ocean, giant impacts, atmospheric escape, and Moon-forming impact should remove or redistribute volatiles; xenon isotopes suggest early loss near one ocean.
 Naturalistic account: deep storage, late delivery, magma-ocean buffering, and recondensation.
 Strain: loss large enough to fractionate noble gases, retention large enough to preserve oceans and deep water.
-DFM expectation: Early escape history inherited in material before Day 3, later xenon terrestrial burden and differentiation record; terrestrial water architecture initialized and preserved inside synchronization boundary.
+DFM expectation: Early escape history is present in Earth's initial specification. Later atmospheric xenon change is a terrestrial burden, not yet accounted for. Terrestrial water architecture is initialized and preserved inside synchronization boundary.
 Status: Strained.
 Discriminator: noble-gas inventory joined to water inventory under one boundary model.
 
@@ -108,8 +108,8 @@ Discriminator: pre-Flood relief, basin volume, heat, and sediment mass balance i
 Observation: modern hydrogen escape near 3 kilograms per second equals about 27 kilograms per second water equivalent, about 8.5 x 10^8 kilograms per year. At modern rate over 4.54 billion years, loss equals about 0.28 percent of present ocean. Over Biblical Christian Designism model terrestrial age of 50,000 to 60,000 years, modern-rate loss is 4.3 to 5.1 x 10^13 kilograms, about 3 to 4 x 10^-8 of present ocean, negligible for inventory.
 Naturalistic account: early hydrodynamic escape, impact erosion, and pre-oxidation hydrogen escape removed far more. Isotope and noble-gas models estimate total loss from 0.13 to 2 present oceans; one deuterium model permits initial oceans 2 to 3 times present volume.
 Strain: early loss large enough to fractionate xenon and deuterium, retention large enough to preserve ocean, exposed land, and deep reservoirs. Initial budget must include lost inventory.
-DFM expectation: Early escape inherited before Day 3, later xenon terrestrial burden not yet accounted history terrestrial burden not yet accounted; terrestrial initial budget includes present reservoirs plus post-deployment escape, with heliosphere and atmosphere limiting modern loss.
-Status: Strained for single-clock naturalism; coherent under synchronization boundary.
+DFM expectation: Early escape history is present in Earth's initial specification. Later atmospheric xenon change is a terrestrial burden, not yet accounted for. The terrestrial initial budget includes present reservoirs plus post-deployment escape, with heliosphere and atmosphere limiting modern loss.
+Status: Strained for single-clock naturalism; Strained for DFM until the terrestrial xenon change is accounted for.
 Discriminator: joint deuterium, xenon, nitrogen, and water inventory under one escape history.
 
 ## Programme consequence
@@ -129,8 +129,8 @@ Discriminator: joint deuterium, xenon, nitrogen, and water inventory under one e
 
 ## Advisor revision 2026-12-28
 
-Revision record: public claim replaced: origin, amount, distribution of Earth water remain open research questions; Designed Functional Maturity proposes initial specification and has not yet derived quantities. Status labels defined in ledger rules; stipulated not derived marked where applicable. Enstatite hydrogen retention credited: Piani and others 2020, material could supply at least three oceans. Flood heat burden numbered: present ocean floor formation and cooling during Flood releases about 6.5 x 10^28 joules, about 18 times ocean boil-away heat, about 80 watts per square meter spread over 50,000 years; heat-removal mechanism missing, order-of-magnitude estimate. Source years and links required per entry in next revision.
+Revision record: public claim replaced: origin, amount, distribution of Earth water remain open research questions; Designed Functional Maturity proposes initial specification and has not yet derived quantities. Enstatite hydrogen retention credited: Piani and others 2020, material could supply at least three oceans. Flood heat burden numbered: present ocean floor formation and cooling during Flood releases about 6.5 x 10^28 joules, about 18 times ocean boil-away heat, about 80 watts per square meter spread over 50,000 years; heat-removal mechanism missing, order-of-magnitude estimate. Source years and links required per entry in next revision.
 
-## JD ruling 2026-12-28: inheritance before Day 3
+## JD ruling 2026-12-28: inheritance before Day 3, as changed by the later cosmic clock ruling
 
-Early escape split assignment ruled: cosmic escape inherited in material before Day 3, terrestrial atmospheric xenon evolution after boundary inside terrestrial accounting. W-003 and W-011 burdens restated accordingly, quantitative xenon account owed.
+Early escape split assignment ruled: early escape signatures set by initial specification, terrestrial atmospheric xenon evolution after boundary inside terrestrial accounting. W-003 and W-011 burdens restated accordingly, quantitative xenon account owed.

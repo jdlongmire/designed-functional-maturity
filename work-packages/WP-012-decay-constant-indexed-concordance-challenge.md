@@ -224,4 +224,4 @@ Rationale. Under the severe-test rule, an auxiliary that has met an adverse test
 
 [Flood quantitative accounting](WP-012/flood-quantitative-accounting.md) version 0.1 filed 2026-12-28 at JD direction: mechanism, heat burden, open gaps and mass accounting. Feeds comparative ledger rows L-06, L-09, L-17.
 
-Dated open list 2026-12-28: F1, F2, F3, F5, E3, X1, X6, X7, S2, S5, S7, W2, W3, W4, W6.
+Dated open list 2026-12-28 (correction numbers from the Advisor verdict on this package, ai-bridge commit 6b86ea2): F1, F2, F3, F5, E3, X1, X6, X7, S2, S5, S7, W2, W3, W4, W6.
