@@ -10,7 +10,7 @@ Extinct nuclides are the hardest radiometric case for pure terrestrial functiona
 
 1. Daughter-isotope correlations record former live parents with half-lives from under 1 million years to about 80 million years.
 2. Present absence of those parents requires many half-lives of decay somewhere in the causal history of the material, unless daughter correlations were initialized directly without live parents.
-3. Heat budget and present material function do almost no work. Parts-per-million to parts-per-ten-thousand daughter-isotope variations in magnesium, tungsten, chromium, nickel, silver, and xenon argued from correlation with parent-element abundance at observed precision.
+3. Heat budget and present material function do almost no work. Daughter variations correlate with parent-element abundance, and present material function does not require that correlation.
 4. Extinct nuclides therefore support traversed decay time in cosmic or precursor history. Extinct nuclides do not, without added synchronization assumptions, prove that terrestrial historical age equals cosmic retrodictive age.
 5. Designed Functional Maturity (DFM) routes that remain coherent are Day 4 asynchronous cosmic deployment, inherited processed material, or direct specification of daughter correlations with chronicle-trace burden accepted. Pure Genesis 1:9 terrestrial initialization does not explain meteorite extinct-nuclide structure.
 
@@ -84,13 +84,13 @@ Ordinary decay over 50,000 to 60,000 terrestrial years leaves parents largely un
 
 Status: logically possible, empirically burdened.
 
-Initialization can specify magnesium-26 excess proportional to aluminum/magnesium, tungsten-182 offset proportional to hafnium/tungsten history, and similar correlations without live parents. Specification then mimics a decay chronicle at isotope-ratio precision. Functional necessity is weak because correlation structure tracks parent abundance do not change bulk material function. Route B is an age-surrogate specification unless a generator predicts held-out correlations from independent functional constraints.
+Initialization can specify magnesium-26 excess proportional to aluminum/magnesium, tungsten-182 offset proportional to hafnium/tungsten history, and similar correlations without live parents. Specification then mimics a decay chronicle at isotope-ratio precision. Functional necessity is weak because bulk material function does not require daughter excesses to track parent-element abundance. Route B is an age-surrogate specification unless a generator predicts held-out correlations from independent functional constraints.
 
 ### Route C: Day 4 asynchronous cosmic deployment
 
 Status: coherent programme route, synchronization burden remains.
 
-Cosmic domain traverses long decay history during Day 4 appointment while terrestrial historical time remains short. Meteorites record genuine cosmic decay, nucleosynthesis, isolation, and differentiation. Earth receives processed material and initialized terrestrial architecture. Route C preserves extinct-nuclide evidence as real cosmic history rather than fabricated chronicle.
+Cosmic domain traverses long decay history during Day 4 appointment while terrestrial historical time remains short. Meteorites record genuine cosmic decay, nucleosynthesis, isolation, and differentiation. Earth's own daughter signals are specified directly and fall under Route B. Route C preserves extinct-nuclide evidence as real cosmic history rather than fabricated chronicle.
 
 Required work:
 
@@ -122,7 +122,7 @@ Heterogeneity challenges precision. Magnesium-isotope work argues initial alumin
 
 1. Extinct nuclides must not be folded into terrestrial heat-budget argument. Heat explains parent inventory for uranium, thorium, and potassium. Heat does not explain extinct daughter correlations.
 2. Genesis 1:9 initialization addresses terrestrial reservoir architecture, amount accounting owed. Genesis 1:9 does not explain meteorite extinct-nuclide chronology.
-3. Day 4 asynchronous deployment becomes load-bearing for cosmic isotope history inside DFM. Synchronization model quality now controls programme credibility on extinct nuclides.
+3. Day 4 deployment is load-bearing for meteorite and lunar isotope history inside DFM. Earth's own signals rest on Route B. Synchronization model quality now controls programme credibility on extinct nuclides.
 4. Public claims must separate terrestrial historical age, cosmic retrodictive age, and material provenance. Conflation invites valid objection.
 5. Next discriminator work: initial-ratio heterogeneity, Earth-Moon tungsten similarity, irradiation products, and cross-system event ordering under asynchronous deployment.
 
@@ -137,8 +137,8 @@ Heterogeneity challenges precision. Magnesium-isotope work argues initial alumin
 
 ## Advisor revision 2026-12-28
 
-Corrections X1 to X7 applied, terrestrial decision held open. Silver-107/silver-109 variation in iron meteorites runs 1.09 to 9.2, eightfold; smallness argument withdrawn, functional necessity argument restated on correlation structure. Terrestrial record added: Isua tungsten-182 excesses to about 21 parts per million, neodymium-142 anomalies about -10 to +15 parts per million, mantle xenon-129 excess, samarium-146 added to system list. Routes added: inherited correlations mixed before object formation; live parents below canonical abundance requires ruling. Extinction requirement set from detection limit, illustrative 10^-14 gives about 32 half-lives. Live iron-60 influxes and plutonium-244 in deep-sea deposits listed as open burden. Chondrule lead-lead versus aluminum-magnesium disagreement and reconciliation literature both reported. Iron-60 remaining fraction 0.9843.
+Corrections X2 to X5 applied; X1, X6 and X7 remain on the dated open list in the parent document. Silver-107/silver-109 variation in iron meteorites runs 1.09 to 9.2, eightfold; smallness argument withdrawn, functional necessity argument restated on correlation structure. Terrestrial record added: Isua tungsten-182 excesses to about 21 parts per million, neodymium-142 anomalies about -10 to +15 parts per million, mantle xenon-129 excess, samarium-146 added to system list. Routes added: inherited correlations mixed before object formation; live parents below canonical abundance requires ruling. Extinction requirement set from detection limit, illustrative 10^-14 gives about 32 half-lives. Live iron-60 influxes and plutonium-244 in deep-sea deposits listed as open burden. Chondrule lead-lead versus aluminum-magnesium disagreement and reconciliation literature both reported. Iron-60 remaining fraction 0.9843.
 
-## JD ruling 2026-12-28: inheritance before Day 3
+## JD ruling 2026-12-28: inheritance before Day 3, as changed by the later cosmic clock ruling
 
-Terrestrial signals ruled inheritance before Day 3: Isua tungsten and neodymium, mantle xenon-129, related signatures arrive in processed inventory assembled Days 1 to 3. Deep-sea iron-60 and plutonium-244 remain open burden, influx timing account owed.
+Isua tungsten and neodymium, mantle xenon-129 and related signatures were present in the material assembled during Days 1 to 3, set by initial specification (Route B). Deep-sea iron-60 and plutonium-244 remain open burden, influx timing account owed.

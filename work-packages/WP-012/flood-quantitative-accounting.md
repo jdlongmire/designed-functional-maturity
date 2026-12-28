@@ -13,7 +13,7 @@ Advisor estimate: present ocean floor formation and cooling during Flood release
 
 Gatekeeper accounting both ways:
 
-1. Burden assumes ocean floor formed hot and cooled conductively inside Flood interval. Hydraulic collapse mechanism both positions stated, 600 terawatts conditional on Flood-formed floor, rough estimate conduction alone, 1300 terawatts at 10,000 years: motion on water films, dissipation in water, shallow detachment, no accelerated mantle convection. Burden applies to catastrophic plate tectonics thermal model directly, to hydrotectonic model only through residual terms: new ocean floor production volume, magma emplacement heat, frictional dissipation in films, sediment burial heat.
+1. Ocean floor origin is open. If the floor formed in or after the Flood, its cooling releases roughly 600 terawatts today for floor 50,000 years old, or about 1,300 at 10,000 years, against about 47 observed (rough estimate, conduction alone). If the floor already existed, the model must say why it was created with heat flow and depth that vary with distance from the ridges. Hydraulic collapse addresses frictional heating, not this cooling heat.
 2. Residual terms unquantified in package. Heat-removal mechanism missing remains accurate ledger status until energy partitioning simulation numbers tied to burden figure.
 3. Naturalistic heat transport burden: mantle convection heat transport, slab thermal structure, and surface heat flow closure across deep time carry own open accounting, graded same rule.
 
@@ -38,6 +38,6 @@ Credibility roadmap phases 0 to 7 in repository: claim-scope locking, minimal co
 
 ## Ledger disposition
 
-L-09 Pangea and L-17 Flood geology remain Open, load-bearing. Mechanism plausibility graded Strained load-bearing both rows under ledger rule 7. Quantitative closure owed items named, accounting follows hypothesis, hypothesis legitimacy not graded by accounting age.
+L-09 Pangea and L-17 Flood geology are graded Strained, load-bearing. Quantitative closure owed items named, accounting follows hypothesis, hypothesis legitimacy not graded by accounting age.
 
-JD rulings 2026-12-28: ocean floor origin open High burden both positions, seafloor heat near 600 terawatts versus 47 terawatts named burden; deep slabs created ballast aligned Flood paper, package aligned to geology line of record.
+JD rulings 2026-12-28: ocean floor origin open High burden both positions, seafloor heat near 600 terawatts versus 47 terawatts if the floor formed in or after the Flood (rough estimate), named burden; deep slabs created ballast aligned Flood paper, package aligned to geology line of record.

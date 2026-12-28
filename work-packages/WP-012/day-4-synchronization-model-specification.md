@@ -35,7 +35,7 @@ Guardrails:
 | T_C | Cosmic proper duration elapsed during Day 4; there is no cosmic clock before Day 4 |
 | S_E | Terrestrial state: water, heat, crust, isotope reservoirs |
 | S_C | Cosmic state: stars, solar system bodies, meteorite parent bodies, Moon |
-| B | Synchronization boundary between cosmic deployment and terrestrial ordinary operation |
+| B | Synchronization boundary at the end of Day 4, between cosmic deployment and ordinary operation |
 | M | Material transfer operator from cosmic reservoir to terrestrial system |
 | L | Stable created regularities governing ordinary operation |
 
@@ -60,7 +60,7 @@ F_L is ordinary evolution under created regularities. G_4 is divine deployment a
 
 Boundary B must specify:
 
-1. **Temporal relation.** T_C elapses in the cosmic domain during Day 4, while Earth's clocks record one ordinary day.
+1. **Temporal relation.** T_C elapses in the cosmic domain during Day 4 and is complete at synchronization, at the end of Day 4. Earth's clocks record one ordinary day.
 2. **Causal continuity.** Light, gravity, solar wind, heliosphere, lunar tides, and seasonal governance operate ordinarily after boundary closure.
 3. **Material continuity.** Earth and Moon material provenance, meteorite parent bodies, and terrestrial isotope reservoirs receive explicit transfer accounting.
 4. **Energy continuity.** Cosmic thermal history, solar luminosity, radiogenic heat, and terrestrial geothermal gradient join without unaccounted energy discontinuity at observable boundary.
@@ -163,9 +163,10 @@ JD ruled on 2026-12-28: "There is no cosmic clock until day 4 all previous days 
 
 Burdens named, not solved:
 
-- Earth's extinct-nuclide signals have no decay time behind them. They are specified directly (Route B), and their source is open. This follows from the ruling but JD has not yet confirmed it. Section 7.1 of PROGRAMME.md requires an explicit provenance analysis for isotope systems; that analysis is owed.
+- Earth's extinct-nuclide signals have no decay time behind them. They are specified directly (Route B), and their source is open. JD's refinement below confirms this. Section 7.1 of PROGRAMME.md requires an explicit provenance analysis for isotope systems; that analysis is owed.
 - Specifying those signals appears to conflict with the maintained-boundary baseline, which allows "no migration of independently warranted histories into initialization". The baseline is not amended, so the conflict stands open.
 - The baseline requires the external Day 4 duration to be independently constrained. Taking it from the meteorite ages does not meet that requirement. The requirement stands unmet.
+- Synchronization at the end of Day 4 needs a stated transition. The programme's own deployment screen (WP-029, Family A) found that an abrupt change of clock rate at that point "is not sufficient" without transition geometry and matching conditions. These are owed.
 - The shared Earth-Moon tungsten signature, and the match between Earth's lead and the meteorite age line, must also be specified or left open.
 
 Hard-core constraint, JD 2026-12-28: hard core is 6 ordinary terrestrial days for Earth. Terrestrial history runs ordinary days creation week, no stretched, dilated, non-ordinary terrestrial days. Cosmic duration and retrodictive coordinate belong cosmic domain, never elapsed terrestrial time. Day 3 boundary and Day 4 maintained boundary stated consistently with ordinary terrestrial days throughout.
@@ -176,4 +177,4 @@ Hard-core item HC-3 WP-013 applies: six ordinary terrestrial days for Earth. Flo
 
 JD ruling 2026-12-28, restated: meteorite and lunar ages are assigned to Day 4. Earth remains six ordinary terrestrial days. The assignment implies a Day 4 cosmic duration near the meteorite ages. That duration is stipulated, the baseline's requirement of an independent constraint is not yet met, and it earns no concordance credit.
 
-JD refinement: synchronization at end of Day 4, burdens open, baseline unmet.
+JD refinement 2026-12-28: synchronization falls at the end of Day 4. Days 1 to 4 are standard terrestrial days, with a terrestrial-only window of a couple of days between Earth's assembly and synchronization. Earth's tungsten, neodymium and xenon signatures are specified in the initial inventory, and their source is an open burden. The baseline's two rules stand unmet, with the cost visible.
