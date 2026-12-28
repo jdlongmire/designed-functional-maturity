@@ -7,7 +7,7 @@ Attribution: Human-Curated, AI-Enabled
 
 ## Claim discipline
 
-Watery Earth is not an anomaly because naturalism lacks any model. Watery Earth is a quantitative anomaly because delivery, retention, inventory, distribution, surface-land balance, isotope fingerprints, and functional coupling must close at once. Designed Functional Maturity treats water as initial architecture: Genesis 1:2 waters present, Genesis 1:6-8 waters separated, Genesis 1:9 waters gathered and dry land produced, Flood later reorganizing reservoirs.
+Watery Earth is not an anomaly because naturalism lacks any model. Watery Earth joint closure is open accounting because delivery, retention, inventory, distribution, surface-land balance, isotope fingerprints, and functional coupling must close at once. Designed Functional Maturity treats water as initial architecture: Genesis 1:2 waters present, Genesis 1:6-8 waters separated, Genesis 1:9 waters gathered and dry land produced, Flood later reorganizing reservoirs.
 
 Status labels: Open, Strained, Coherent, Discriminating.
 
@@ -54,7 +54,7 @@ Discriminator: exposed-land history joined to mantle inventory and net flux.
 Observation: transition zone locally wet; geophysical summaries estimate upper mantle near 0.04 ocean, transition zone 0.2 to 1 ocean, lower mantle under 2 oceans; wider literature estimates span 0.5 to 15 oceans.
 Naturalistic account: subduction recycling plus primordial storage.
 Strain: storage capacity often reported as inventory; global amount remains model dependent.
-DFM expectation: massive deep water unsurprising through Pangea partition plus Flood subduction emplacement.
+Biblical Christian Designism expectation: deep water through Pangea partition plus Flood subduction emplacement, slabs Flood-emplaced, amount owed.
 Status: Open.
 Discriminator: global conductivity and seismic mapping away from slabs.
 
@@ -129,7 +129,7 @@ Discriminator: joint deuterium, xenon, nitrogen, and water inventory under one e
 
 ## Advisor revision 2026-12-28
 
-Corrections W1, W2, W4, W5, W6 applied; W3 held for JD ruling. Strongest public claim withdrawn, replaced: origin, amount, distribution of Earth water remain open research questions; Designed Functional Maturity proposes initial specification and has not yet derived quantities. Status labels defined and applied symmetrically; stipulated not derived marked where applicable. Enstatite hydrogen retention credited: Piani and others 2020, material could supply at least three oceans. Flood heat burden numbered: present ocean floor formation and cooling during Flood releases about 6.5 x 10^28 joules, about 18 times ocean boil-away heat, about 80 watts per square meter spread over 50,000 years; heat-removal mechanism missing, order-of-magnitude estimate. Source years and links required per entry in next revision.
+Revision record: public claim replaced: origin, amount, distribution of Earth water remain open research questions; Designed Functional Maturity proposes initial specification and has not yet derived quantities. Status labels defined and applied symmetrically; stipulated not derived marked where applicable. Enstatite hydrogen retention credited: Piani and others 2020, material could supply at least three oceans. Flood heat burden numbered: present ocean floor formation and cooling during Flood releases about 6.5 x 10^28 joules, about 18 times ocean boil-away heat, about 80 watts per square meter spread over 50,000 years; heat-removal mechanism missing, order-of-magnitude estimate. Source years and links required per entry in next revision.
 
 ## JD ruling 2026-12-28: inheritance before Day 3
 
