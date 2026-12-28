@@ -30,7 +30,7 @@ Model content:
 - Earth begins with a vast water budget, partitioned among surface ocean, crustal reservoirs, mantle-bound hydroxyl, and waters above the expanse in the created order.
 - Genesis 1:9 gathers waters and exposes dry land. Reservoir partition and land-sea boundary are initialized together.
 - Deep mantle water is part of the total budget. Transition-zone minerals such as ringwoodite and wadsleyite can store water as hydroxyl in crystal structure. One weight percent water across the transition zone equals nearly three surface oceans by mass.
-- Deep water has two expected sources in the model: initialization partition during Pangea production, and Flood subduction emplacement. Reservoir-by-reservoir accounting must decide proportions. Massive subducted water is therefore unsurprising under the model.
+- Deep water has two expected sources in the model: initialization partition during Pangea production, and Flood subduction emplacement. Reservoir-by-reservoir accounting must decide proportions. Deep water retrodictive fit credited, amount prediction owed. Deep slabs Flood-emplaced per JD ruling 2026-12-28, not created in place. Most current ocean floor formed during Flood under hydraulic collapse.
 
 Functions:
 

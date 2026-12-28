@@ -67,3 +67,6 @@ JD direction, 2026-12-28: ledger stays live as model fleshes out. Every new mode
 4. Reservoir inventory table feeding L-05, L-06, L-07.
 5. Synchronization transfer model feeding L-02, L-14, L-15.
 6. Concordance prevalence audit feeding L-01.
+Advisor second diff check 2026-12-28: RETURN FOR REVISION narrower, rules 7-8 pass, 11 of 30 closed, blockers withdrawn wording, cosmic duration contradictions D1-D4, ledger regrade owed, flood accounting N1-N5. Revision held pending JD decisions on duration scope, ocean floor timing, deep slabs. Public use deep water, anomaly, Flood heat wording advised against.
+
+Regrade 2026-12-28 under rules 7-8: L-01 L-02 naturalism Earned with held-out concordance and extinct correlation structure named; L-17 Earned ordering only, absolute tie rests L-03 Plausible; L-04 L-07 L-16 both sides Plausible mechanism numbers open; L-09 L-17 Biblical Christian Designism Strained on seafloor heat figure; L-18 both graded Open foundation; L-02 L-07 L-14 updated inheritance ruling, Earth-Moon common source before separation.
