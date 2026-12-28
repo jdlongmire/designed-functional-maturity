@@ -19,7 +19,7 @@ initial water budget
 
 Genesis 1:9 is the geo-thermal initialization event at the center of the Earth-system sequence: waters gathered into one place, dry land appears, reservoir boundaries and thermal architecture are set together.
 
-Clarification, JD, 2026-12-28: discovery of massive subducted water is an unsurprising result of both the initialization of Pangea and the catastrophic Flood. Pangea initialization partitions a vast water budget into surface, crustal, and mantle reservoirs as land architecture and geothermal structure are produced. Catastrophic Flood subduction then drives additional surface and crustal water into deep mantle storage. Massive deep water is therefore an expected model outcome, not an anomaly requiring rescue and not a surprising add-on after discovery. Evidential force depends on amount, distribution, and reservoir signatures matching the two-route accounting better than rival histories.
+Clarification, JD, 2026-12-28: evidence of locally hydrated transition zone is retrodictive fit of both the initialization of Pangea and the catastrophic Flood. Pangea initialization partitions a vast water budget into surface, crustal, and mantle reservoirs as land architecture and geothermal structure are produced. Catastrophic Flood subduction then drives additional surface and crustal water into deep mantle storage. Deep water amount remains debated, capacity is not inventory, amount prediction owed. Evidential force depends on amount, distribution, and reservoir signatures matching the two-route accounting better than rival histories.
 
 ## 1. Initial water budget
 
@@ -86,8 +86,8 @@ Quantitative frame:
 - Present radiogenic heat production is roughly 20 terawatts.
 - Total surface heat loss is roughly 47 terawatts.
 - One surface ocean has heat capacity near 5.9 x 10^24 joules per kelvin.
-- Ordinary radiogenic heat over biblical chronology is readily buffered and exported by the water budget.
-- Accelerated decay is a different claim. Integrated decay energy over billions of years is near 10^30 joules. Vaporizing three oceans absorbs only about 1.1 x 10^28 joules. Water budget therefore does not rescue accelerated decay heat or radiation burdens.
+- Ordinary radiogenic heat over 50,000 to 60,000 years is readily buffered and exported by the water budget.
+- Accelerated decay is a different claim. Integrated decay energy over billions of years is about 6 x 10^30 joules. Vaporizing three oceans absorbs only about 1.1 x 10^28 joules. Water budget therefore does not rescue accelerated decay heat or radiation burdens.
 
 Limits:
 

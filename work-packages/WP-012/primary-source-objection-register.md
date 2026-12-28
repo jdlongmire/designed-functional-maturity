@@ -30,7 +30,7 @@ Feeds comparative model ledger rows L-11, L-12, L-13 under standing watch.
 - Result: all ten samples detectable; mean near 0.25 pMC, standard deviation 0.109 pMC; range roughly 0.10 to 0.46 pMC; apparent radiocarbon ages 44,000 to 57,000 years if initial ratio near modern.
 - Creationist interpretation: intrinsic carbon-14, recent burial, Flood chronology.
 - Mainstream reply: modern-carbon contamination in burial, storage, preparation, graphitization; AMS background; in-situ production by neutron reactions on nitrogen impurities.
-- Corpus compatibility: strong prima facie fit. Apparent ages 44,000 to 57,000 years sit inside or near JD 50,000 to 60,000 year terrestrial frame without accelerated decay. Contamination partition still required; initial atmospheric ratio under DFM boundary conditions unstated.
+- Corpus compatibility: fit not yet discriminating, range near method practical limit where slight contamination gives similar ages. Apparent ages 44,000 to 57,000 years sit inside or near JD 50,000 to 60,000 year terrestrial frame without accelerated decay. Contamination partition still required; initial atmospheric ratio under DFM boundary conditions unstated.
 - Ledger: L-13. Status: Plausible, blank accounting open.
 - Next step: blank-controlled replication audit, sample-size dependence, nitrogen-content correlation check.
 
