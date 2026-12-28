@@ -36,7 +36,7 @@ Discriminator: reservoir-specific hydrogen isotope mapping against slab geometry
 Observation: magma ocean, giant impacts, atmospheric escape, and Moon-forming impact should remove or redistribute volatiles; xenon isotopes suggest early loss near one ocean.
 Naturalistic account: deep storage, late delivery, magma-ocean buffering, and recondensation.
 Strain: loss large enough to fractionate noble gases, retention large enough to preserve oceans and deep water.
-DFM expectation: Day 4 cosmic history carries impact and differentiation record; terrestrial water architecture initialized and preserved inside synchronization boundary.
+DFM expectation: Early escape history inherited in material before Day 3, later xenon terrestrial burden and differentiation record; terrestrial water architecture initialized and preserved inside synchronization boundary.
 Status: Strained.
 Discriminator: noble-gas inventory joined to water inventory under one boundary model.
 
@@ -72,7 +72,7 @@ Discriminator: slab-by-slab deep water flux past arc dehydration.
 Observation: wet transition-zone regions cluster near subducted slabs, especially Pacific settings; other regions appear drier.
 Naturalistic account: slab accumulation and regional recycling.
 Strain: globally massive primordial reservoir must explain dry regions; purely recycled reservoir must explain wet regions far from plausible slab history.
-DFM expectation: heterogeneous partition from Pangea architecture plus Flood slab emplacement.
+DFM expectation: heterogeneous partition from Pangea architecture plus created slabs, with Flood water storage; transport route open.
 Status: Discriminating.
 Discriminator: hydration map against slab geometry, craton boundaries, and Flood tectonic reconstruction.
 
@@ -108,7 +108,7 @@ Discriminator: pre-Flood relief, basin volume, heat, and sediment mass balance i
 Observation: modern hydrogen escape near 3 kilograms per second equals about 27 kilograms per second water equivalent, about 8.5 x 10^8 kilograms per year. At modern rate over 4.54 billion years, loss equals about 0.28 percent of present ocean. Over Biblical Christian Designism model terrestrial age of 50,000 to 60,000 years, modern-rate loss is 4.3 to 5.1 x 10^13 kilograms, about 3 to 4 x 10^-8 of present ocean, negligible for inventory.
 Naturalistic account: early hydrodynamic escape, impact erosion, and pre-oxidation hydrogen escape removed far more. Isotope and noble-gas models estimate total loss from 0.13 to 2 present oceans; one deuterium model permits initial oceans 2 to 3 times present volume.
 Strain: early loss large enough to fractionate xenon and deuterium, retention large enough to preserve ocean, exposed land, and deep reservoirs. Initial budget must include lost inventory.
-DFM expectation: Day 4 cosmic deployment carries early escape history in cosmic domain; terrestrial initial budget includes present reservoirs plus post-deployment escape, with heliosphere and atmosphere limiting modern loss.
+DFM expectation: Early escape inherited before Day 3, later xenon terrestrial burden not yet accounted history in cosmic domain; terrestrial initial budget includes present reservoirs plus post-deployment escape, with heliosphere and atmosphere limiting modern loss.
 Status: Strained for single-clock naturalism; coherent under synchronization boundary.
 Discriminator: joint deuterium, xenon, nitrogen, and water inventory under one escape history.
 
@@ -129,7 +129,7 @@ Discriminator: joint deuterium, xenon, nitrogen, and water inventory under one e
 
 ## Advisor revision 2026-12-28
 
-Revision record: public claim replaced: origin, amount, distribution of Earth water remain open research questions; Designed Functional Maturity proposes initial specification and has not yet derived quantities. Status labels defined and applied symmetrically; stipulated not derived marked where applicable. Enstatite hydrogen retention credited: Piani and others 2020, material could supply at least three oceans. Flood heat burden numbered: present ocean floor formation and cooling during Flood releases about 6.5 x 10^28 joules, about 18 times ocean boil-away heat, about 80 watts per square meter spread over 50,000 years; heat-removal mechanism missing, order-of-magnitude estimate. Source years and links required per entry in next revision.
+Revision record: public claim replaced: origin, amount, distribution of Earth water remain open research questions; Designed Functional Maturity proposes initial specification and has not yet derived quantities. Status labels defined in ledger rules; stipulated not derived marked where applicable. Enstatite hydrogen retention credited: Piani and others 2020, material could supply at least three oceans. Flood heat burden numbered: present ocean floor formation and cooling during Flood releases about 6.5 x 10^28 joules, about 18 times ocean boil-away heat, about 80 watts per square meter spread over 50,000 years; heat-removal mechanism missing, order-of-magnitude estimate. Source years and links required per entry in next revision.
 
 ## JD ruling 2026-12-28: inheritance before Day 3
 
