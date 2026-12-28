@@ -52,6 +52,10 @@ DFM earns no row yet at Earned status under ledger rules. Strongest rows are Pla
 
 Ledger verdict: naturalism leads on historical isotope generation; DFM leads on initial-condition expectation for watery Earth; neither model closes joint account. Public claim discipline follows row status, not programme preference.
 
+## Standing watch
+
+JD direction, 2026-12-28: ledger stays live as model fleshes out. Every new model element, quantitative closure, advisor correction, or primary-source result gets mapped to affected ledger rows in same piece of work. Row status changes only on evidence meeting accounting rules. New observation classes get new rows rather than forced fits. Balance reading restated whenever load-bearing row changes status.
+
 ## Next ledger work
 
 1. Advisor verdict integration after session 3b50ce1337054ba9 returns.
