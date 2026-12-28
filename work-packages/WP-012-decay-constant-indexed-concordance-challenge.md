@@ -194,7 +194,7 @@ Formal identifiability note version 0.1 is filed at [WP-012/formal-identifiabili
 
 Remaining work: advisor verification, extinct-nuclide and non-heat-system severe tests, full-covariance dataset treatment, and primary-source objection register.
 
-Initialized Earth-system research note filed at [WP-012/initialized-earth-system.md](WP-012/initialized-earth-system.md): finely tuned initial watery Earth, Genesis 1:9 geo-thermal initialization, Pangea production, Day 4 heliosphere initialization, and Flood reorganization. Massive subducted water is an expected result of Pangea initialization plus catastrophic Flood subduction.
+Initialized Earth-system research note filed at [WP-012/initialized-earth-system.md](WP-012/initialized-earth-system.md): finely tuned initial watery Earth, Genesis 1:9 geo-thermal initialization, Pangea production, Day 4 heliosphere initialization, and Flood reorganization. Evidence of a locally hydrated transition zone is compatible with the model; the amount is not yet derived.
 
 Extinct-nuclide severe test version 0.1 filed at [WP-012/extinct-nuclide-severe-test.md](WP-012/extinct-nuclide-severe-test.md). Verdict: extinct nuclides support traversed decay in cosmic or precursor history, burden pure terrestrial functional initialization, and make Day 4 asynchronous deployment load-bearing for cosmic isotope history.
 
@@ -214,7 +214,7 @@ Rationale. Under the severe-test rule, an auxiliary that has met an adverse test
 
 ## Comparative model ledger
 
-[Comparative model ledger](WP-012/comparative-model-ledger.md) version 0.1 filed 2026-12-28 at JD direction: 18 rows comparing single-clock naturalism and Designed Functional Maturity under symmetric burden, no stacking, status vocabulary Earned / Plausible / Open / Strained / Declined, discriminator required per row. Balance reading: naturalism leads on historical isotope generation, Designed Functional Maturity leads on initial-condition expectation for watery Earth, neither model closes joint account.
+[Comparative model ledger](WP-012/comparative-model-ledger.md) version 0.1 filed 2026-12-28 at JD direction: 18 rows comparing single-clock naturalism and Designed Functional Maturity under symmetric burden, no stacking, status vocabulary Earned / Plausible / Open / Strained / Declined, discriminator required per row. Balance reading: naturalism leads on historical isotope generation, Designed Functional Maturity states a watery start directly, with amounts not yet derived, neither model closes joint account.
 
 ## Primary-source objection register
 
@@ -222,4 +222,6 @@ Rationale. Under the severe-test rule, an auxiliary that has met an adverse test
 
 ## Flood quantitative accounting
 
-[Flood quantitative accounting](WP-012/flood-quantitative-accounting.md) version 0.1 filed 2026-12-28 at JD direction: seven entries, helium retention, carbon-14 in coal and diamond, polonium radiohalos, Bass Rapids and Brahma discordant isochrons, Mount St. Helens excess argon. Observation separated from RATE accelerated-decay interpretation, declined auxiliary A-002. Feeds comparative ledger rows L-11, L-12, L-13.
+[Flood quantitative accounting](WP-012/flood-quantitative-accounting.md) version 0.1 filed 2026-12-28 at JD direction: mechanism, heat burden, open gaps and mass accounting. Feeds comparative ledger rows L-06, L-09, L-17.
+
+Dated open list 2026-12-28: F1, F2, F3, F5, E3, X1, X6, X7, S2, S5, S7, W2, W3, W4, W6.
