@@ -60,7 +60,7 @@ JD direction, 2026-12-28: ledger stays live as model fleshes out. Every new mode
 
 1. Advisor verdict integration after session 3b50ce1337054ba9 returns.
 2. Primary-source objection register feeding L-11, L-12, L-13.
-3. Flood quantitative accounting feeding L-09, L-17, L-06.
+3. Flood quantitative accounting feeding L-09, L-17, L-06, grounded in jdlongmire/global-flood-hydrotectonic-model, geology line of record for Biblical Christian Designism: hydraulic collapse mechanism answering catastrophic plate tectonics heat problem, energy partitioning simulation, open issues I-0001 to I-0005, planning phases 0 to 7. Flood rows inherit that repository open burdens rather than restating mechanism from scratch.
 4. Reservoir inventory table feeding L-05, L-06, L-07.
 5. Synchronization transfer model feeding L-02, L-14, L-15.
 6. Concordance prevalence audit feeding L-01.

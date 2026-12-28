@@ -268,3 +268,7 @@ Priority discriminators:
 - Schmandt and Jacobsen transition-zone dehydration melting evidence, Science, 2014.
 - Pearson and coauthors water-rich ringwoodite inclusion evidence, Nature, 2014.
 - Radiometric concordance assumption decomposition dossier, version 0.1, 2026-12-28.
+
+## Flood component repository
+
+Global catastrophic Flood component lives in jdlongmire/global-flood-hydrotectonic-model, geology line of record for Biblical Christian Designism. Hydraulic collapse mechanism, energy partitioning work, and open issues I-0001 to I-0005 sit there; initialized Earth-system note consumes that model rather than duplicating mechanism.
