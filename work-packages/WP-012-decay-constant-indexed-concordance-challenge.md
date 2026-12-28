@@ -215,3 +215,7 @@ Rationale. Under the severe-test rule, an auxiliary that has met an adverse test
 ## Comparative model ledger
 
 [Comparative model ledger](WP-012/comparative-model-ledger.md) version 0.1 filed 2026-12-28 at JD direction: 18 rows comparing single-clock naturalism and Designed Functional Maturity under symmetric burden, no stacking, status vocabulary Earned / Plausible / Open / Strained / Declined, discriminator required per row. Balance reading: naturalism leads on historical isotope generation, Designed Functional Maturity leads on initial-condition expectation for watery Earth, neither model closes joint account.
+
+## Primary-source objection register
+
+[Primary-source objection register](WP-012/primary-source-objection-register.md) version 0.1 filed 2026-12-28 at JD direction: seven entries, helium retention, carbon-14 in coal and diamond, polonium radiohalos, Bass Rapids and Brahma discordant isochrons, Mount St. Helens excess argon. Observation separated from RATE accelerated-decay interpretation, declined auxiliary A-002. Feeds comparative ledger rows L-11, L-12, L-13.
