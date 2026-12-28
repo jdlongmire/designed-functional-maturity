@@ -8,7 +8,7 @@ Feeds comparative model ledger rows L-11, L-12, L-13 under standing watch.
 1. Observation separated from interpretation. Radioisotopes and the Age of the Earth (RATE) accelerated-decay reading is declined auxiliary A-002 in Designed Functional Maturity (DFM); RATE observations enter only with interpretation stripped and re-accounted.
 2. Each entry: primary source, sample, method, result with uncertainty, creationist interpretation, mainstream reply, corpus compatibility, ledger mapping, status, next verification step.
 3. Secondary syntheses are leads only. Numerical claims require primary table verification before public use.
-4. JD model terrestrial age 50,000 to 60,000 years. Objections framed for 6,000-year chronology require re-accounting before corpus use.
+4. Biblical Christian Designism model terrestrial age 50,000 to 60,000 years. Objections framed for 6,000-year chronology require re-accounting before corpus use.
 
 ## O-01 Helium retention in Fenton Hill zircons
 

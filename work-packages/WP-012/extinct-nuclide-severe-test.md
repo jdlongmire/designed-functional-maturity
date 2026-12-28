@@ -55,7 +55,7 @@ Short-lived radionuclide presence is inferred from daughter excesses correlating
 
 ## 3. Terrestrial-chronology decay arithmetic
 
-JD model terrestrial age is 50,000 to 60,000 years. Fraction of live parent remaining after 60,000 years, the upper bound, at ordinary decay rates:
+Biblical Christian Designism model terrestrial age is 50,000 to 60,000 years. Fraction of live parent remaining after 60,000 years, the upper bound, at ordinary decay rates:
 
 | Parent | Remaining fraction |
 |---|---:|
