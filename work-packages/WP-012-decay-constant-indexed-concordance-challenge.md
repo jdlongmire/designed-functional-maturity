@@ -225,3 +225,5 @@ Rationale. Under the severe-test rule, an auxiliary that has met an adverse test
 [Flood quantitative accounting](WP-012/flood-quantitative-accounting.md) version 0.1 filed 2026-12-28 at JD direction: mechanism, heat burden, open gaps and mass accounting. Feeds comparative ledger rows L-06, L-09, L-17.
 
 Dated open list 2026-12-28 (correction numbers from the Advisor verdict on this package, ai-bridge commit 6b86ea2): F1, F2, F3, F5, E3, X1, X6, X7, S2, S5, S7, W2, W3, W4, W6.
+
+Sixth named burden, JD 2026-12-28: ledger L-01 may rely on daughter specification that specification line 132 names as failure or weakening condition, no functional or inherited source yet. Draft accepted with open burdens, Advisor PASS WITH FINDINGS tree 3c6d94271a0a6973646420f4d344bb54247b656d. Public deep water Flood heat wording held pending thinx-gpt read. Synchronization end Day 4 confirmed, window starts Earth assembly terrestrial-only Days 1 to 4.
