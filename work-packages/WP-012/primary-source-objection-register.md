@@ -96,6 +96,6 @@ Feeds comparative model ledger rows L-11, L-12, L-13 under standing watch.
 
 ## Register balance
 
-Strongest corpus fit: O-02 carbon-14 in coal, apparent ages inside JD terrestrial frame. Hardest re-accounting: O-01 helium, diffusion age below terrestrial frame and interpretation tied to declined auxiliary. Most instructive internal correction: O-04, RATE itself rejected Gentry primordial reading. Discordance entries O-05 and O-06 cut both ways: against simplistic concordance claims and against DFM generator claims. No entry closes a ledger row at Earned status in version 0.1.
+O-02 compatible with terrestrial frame but does not discriminate carbon-14 in coal, apparent ages inside JD terrestrial frame. Hardest re-accounting: O-01 helium, diffusion age below terrestrial frame and interpretation tied to declined auxiliary. Most instructive internal correction: O-04, RATE itself rejected Gentry primordial reading. Discordance entries O-05 and O-06 cut both ways: against simplistic concordance claims and against DFM generator claims. No entry closes a ledger row at Earned status in version 0.1.
 
 Hard-core constraint, JD 2026-12-28: hard core is 6 ordinary terrestrial days for Earth. Terrestrial history runs ordinary days creation week, no stretched, dilated, non-ordinary terrestrial days. Cosmic duration and retrodictive coordinate belong cosmic domain and inventory processing before assembly, never elapsed terrestrial time. Day 3 boundary and Day 4 maintained boundary stated consistently with ordinary terrestrial days throughout.

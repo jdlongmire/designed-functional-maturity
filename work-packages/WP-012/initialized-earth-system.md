@@ -19,7 +19,7 @@ initial water budget
 
 Genesis 1:9 is the geo-thermal initialization event at the center of the Earth-system sequence: waters gathered into one place, dry land appears, reservoir boundaries and thermal architecture are set together.
 
-Clarification, JD, 2026-12-28: evidence of locally hydrated transition zone is retrodictive fit of both the initialization of Pangea and the catastrophic Flood. Pangea initialization partitions a vast water budget into surface, crustal, and mantle reservoirs as land architecture and geothermal structure are produced. Catastrophic Flood subduction then drives additional surface and crustal water into deep mantle storage. Deep water amount remains debated, capacity is not inventory, amount prediction owed. Evidential force depends on amount, distribution, and reservoir signatures matching the two-route accounting better than rival histories.
+Clarification, JD, 2026-12-28: evidence of locally hydrated transition zone is compatible with both the initialization of Pangea and the catastrophic Flood. Pangea initialization partitions a vast water budget into surface, crustal, and mantle reservoirs as land architecture and geothermal structure are produced. Catastrophic Flood subduction then drives additional surface and crustal water into deep mantle storage. Deep water amount remains debated, capacity is not inventory, amount prediction owed. Evidential force depends on amount, distribution, and reservoir signatures matching the two-route accounting better than rival histories.
 
 ## 1. Initial water budget
 
@@ -30,7 +30,7 @@ Model content:
 - Earth begins with a vast water budget, partitioned among surface ocean, crustal reservoirs, mantle-bound hydroxyl, and waters above the expanse in the created order.
 - Genesis 1:9 gathers waters and exposes dry land. Reservoir partition and land-sea boundary are initialized together.
 - Deep mantle water is part of the total budget. Transition-zone minerals such as ringwoodite and wadsleyite can store water as hydroxyl in crystal structure. One weight percent water across the transition zone equals nearly three surface oceans by mass.
-- Deep water has two expected sources in the model: initialization partition during Pangea production, and Flood subduction emplacement. Reservoir-by-reservoir accounting must decide proportions. Deep water retrodictive fit credited, amount prediction owed. Deep slabs created ballast per Flood paper version 2.5 geology line of record, created-slab support for pre-Flood continents, deep water storage restated without Flood slab emplacement. Ocean floor origin open High burden, both positions stated: formed during or after Flood, or pre-existing. Seafloor heat near 600 terawatts against 47 terawatts whole-Earth named burden.
+- Deep water has two expected sources in the model: initialization partition during Pangea production, and Flood subduction emplacement. Reservoir-by-reservoir accounting must decide proportions. Deep water local hydration compatible, no credit until amount derived, amount prediction owed. Deep slabs created ballast per Flood paper version 2.5 geology line of record, created-slab support for pre-Flood continents, deep water storage restated without created slabs, with Flood water storage; transport route open. Ocean floor origin open High burden, both positions stated: formed during or after Flood, or pre-existing. Seafloor heat near 600 terawatts against 47 terawatts whole-Earth named burden.
 
 Functions:
 

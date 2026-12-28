@@ -10,7 +10,7 @@ Extinct nuclides are the hardest radiometric case for pure terrestrial functiona
 
 1. Daughter-isotope correlations record former live parents with half-lives from under 1 million years to about 80 million years.
 2. Present absence of those parents requires many half-lives of decay somewhere in the causal history of the material, unless daughter correlations were initialized directly without live parents.
-3. Heat budget and present material function do almost no work. Parts-per-million to parts-per-ten-thousand daughter-isotope variations in magnesium, tungsten, chromium, nickel, silver, and xenon carry no plausible terrestrial functional necessity at observed precision.
+3. Heat budget and present material function do almost no work. Parts-per-million to parts-per-ten-thousand daughter-isotope variations in magnesium, tungsten, chromium, nickel, silver, and xenon argued from correlation with parent-element abundance at observed precision.
 4. Extinct nuclides therefore support traversed decay time in cosmic or precursor history. Extinct nuclides do not, without added synchronization assumptions, prove that terrestrial historical age equals cosmic retrodictive age.
 5. Designed Functional Maturity (DFM) routes that remain coherent are Day 4 asynchronous cosmic deployment, inherited processed material, or direct specification of daughter correlations with chronicle-trace burden accepted. Pure Genesis 1:9 terrestrial initialization does not explain meteorite extinct-nuclide structure.
 
@@ -84,7 +84,7 @@ Ordinary decay over 50,000 to 60,000 terrestrial years leaves parents largely un
 
 Status: logically possible, empirically burdened.
 
-Initialization can specify magnesium-26 excess proportional to aluminum/magnesium, tungsten-182 offset proportional to hafnium/tungsten history, and similar correlations without live parents. Specification then mimics a decay chronicle at isotope-ratio precision. Functional necessity is weak because tiny isotope variations do not change bulk material function. Route B is an age-surrogate specification unless a generator predicts held-out correlations from independent functional constraints.
+Initialization can specify magnesium-26 excess proportional to aluminum/magnesium, tungsten-182 offset proportional to hafnium/tungsten history, and similar correlations without live parents. Specification then mimics a decay chronicle at isotope-ratio precision. Functional necessity is weak because correlation structure tracks parent abundance do not change bulk material function. Route B is an age-surrogate specification unless a generator predicts held-out correlations from independent functional constraints.
 
 ### Route C: Day 4 asynchronous cosmic deployment
 
