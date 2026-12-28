@@ -20,6 +20,7 @@ Models compared:
 4. Status vocabulary: Earned (independent constraint plus held-out structure), Plausible (coherent mechanism, quantitative closure open), Open (named burden, no closure yet), Strained (quantitative tension under stated assumptions), Declined (auxiliary rejected by programme).
 5. Severity: load-bearing (model claim fails without closure), material (claim weakens), local (bounded anomaly).
 6. Discriminator must be statable before result is known.
+7. Detailed accounting follows hypothesis (JD, 2026-12-28). Hypothesis stated first, quantitative accounting developed after, on both sides. Ledger grades current accounting state, never hypothesis legitimacy. Open row means accounting owed, not hypothesis weakened. Retrodictive predictions play both ways (JD, 2026-12-28): each model retrodicts present traces from stated history, naturalism from deep-time process, Biblical Christian Designism from initial specification plus five-epoch history. Retrodictive fit credited symmetrically; accommodation penalty applies only where auxiliary fitted to result without independent constraint, either side. Naturalistic delivery, recycling, and escape accounting developed across decades after hypothesis; Biblical Christian Designism accounting receives same developmental standing.
 
 ## Ledger
 
