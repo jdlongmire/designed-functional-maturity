@@ -114,7 +114,7 @@ Discriminator: joint deuterium, xenon, nitrogen, and water inventory under one e
 
 ## Programme consequence
 
-1. Strongest public claim: Earth water inventory, distribution, retention, and functional coupling form quantitative anomaly for metaphysical naturalism and expected initial condition under DFM.
+1. Public claim: origin, amount, distribution of Earth water remain open research questions; Biblical Christian Designism states watery start directly, amounts not yet derived. Xenon burden: half-ocean hydrogen loss in 60,000 years needs about 4 x 10^7 kilograms per second, 14 million times modern rate, episodic escape or Flood reset with progressive trend account owed.
 2. Claim boundary: deep inventory amount remains uncertain; capacity must not be reported as measured inventory.
 3. DFM burden remains Flood quantitative accounting and reservoir signature mapping.
 4. Next work: reservoir inventory table with uncertainty, slab flux audit, hydrogen isotope map, and Flood mass-energy balance.

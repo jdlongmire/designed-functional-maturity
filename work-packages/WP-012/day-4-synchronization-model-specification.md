@@ -12,7 +12,7 @@ Specification joins two accounts without conflating clocks:
 1. Finely tuned initial watery Earth: terrestrial water budget, radiogenic heat budget, Pangea architecture, and Flood reorganization.
 2. Day 4 cosmic deployment: meteorite, lunar, extinct-nuclide, and lead-lead retrodictive history as genuine cosmic process history.
 
-Central claim: cosmic retrodictive duration and terrestrial historical duration are distinct variables joined at a synchronization boundary. Naturalistic absolute chronology is anchored extraterrestrially, then tied to Earth through shared-reservoir and synchronization assumptions. DFM accepts extraterrestrial process history while contesting automatic synchronization to terrestrial historical age.
+Central claim: cosmic retrodictive duration and terrestrial historical duration are distinct variables joined at a synchronization boundary. Planetary age anchor is extraterrestrial; terrestrial minerals dated from own decay constants, ash beds hard case, Day 4 deployment does not by itself explain terrestrial concordance. DFM accepts extraterrestrial process history while contesting automatic synchronization to terrestrial historical age.
 
 ## 2. Textual boundary
 
@@ -49,7 +49,7 @@ Day 4 specialization:
 
 ```text
 S_C(final) = F_L^{T_C}(S_C(initial))
-S_E(Day 4) = G_4(Phi_4, L, B_4, S_E(Day 3), M(S_C))
+S_E(Day 3) = A(M(S_C)); S_E(Day 4) = G_4(Phi_4, L, B_4, S_E(Day 3)) with maintained boundary, no Day 4 material transfer
 T_C >> 1 terrestrial day
 T_H remains terrestrial historical duration, 50,000 to 60,000 years in Biblical Christian Designism model
 ```
@@ -147,7 +147,7 @@ Age-surrogate rule from WP-012 applies: fitted synchronization parameter renamed
 
 ## 11. Claim discipline
 
-Permitted claim: Day 4 asynchronous deployment accounts for extraterrestrial retrodictive history as genuine cosmic process while preserving terrestrial historical chronology and finely tuned initial watery Earth.
+Permitted claim: Day 4 asynchronous deployment is proposed auxiliary under which extraterrestrial retrodictive history could be genuine cosmic process; boundary, transfer, duration accounting in progress. Cosmic processing duration before Day 3 stated as real cosmic-domain duration, sourced from retrodictive coordinate defined in specification, JD decision 2026-12-28. Earth and Moon common source before separation required for tungsten similarity. Maintained-boundary baseline cited, covers Day Four, processing Days 1 to 3 governed by inheritance ruling.
 
 Not yet permitted claim: synchronization model empirically explains concordance or extinct-nuclide ordering better than single-clock history. Discriminator and held-out prediction remain open.
 

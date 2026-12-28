@@ -60,7 +60,8 @@ Biblical Christian Designism model terrestrial age is 50,000 to 60,000 years. Fr
 | Parent | Remaining fraction |
 |---|---:|
 | Aluminum-26 | 0.9436 |
-| Iron-60 | 0.9842 |
+| Iron-60 | 0.9843 |
+| Samarium-146 | 0.9996 |
 | Manganese-53 | 0.9888 |
 | Palladium-107 | 0.9936 |
 | Hafnium-182 | 0.9953 |
@@ -69,7 +70,7 @@ Biblical Christian Designism model terrestrial age is 50,000 to 60,000 years. Fr
 
 Consequence: live extinct parents initialized at canonical early-solar-system ratios during terrestrial creation week would still be present at nearly full strength. Aluminum-26 at canonical ratio in rocky material would also carry major heat production. Present absence therefore excludes simple live-parent terrestrial initialization at canonical abundance, absent a separate removal or decay regime.
 
-Reduction by a factor of about 1,000 requires ten half-lives: about 7 million years for aluminum-26, 89 million years for hafnium-182, 157 million years for iodine-129, and 800 million years for plutonium-244.
+Extinction set by detection limit: illustrative 10^-14 ratio requires about 32 half-lives, aluminum-26 about 23 million years. Silver-107/silver-109 range 1.09 to 9.2 tabulated, correlation structure argument. Isua tungsten and neodymium inheritance must explain unmixed survival and neodymium sign both ways. Chondrule disagreement Bollard 2017 and reconciliation Desch 2022 both reported. Low-abundance live parents ruled insufficient for canonical correlations without inherited component.
 
 ## 4. Candidate DFM routes
 
@@ -120,7 +121,7 @@ Heterogeneity challenges precision. Magnesium-isotope work argues initial alumin
 ## 6. Programme consequence
 
 1. Extinct nuclides must not be folded into terrestrial heat-budget argument. Heat explains parent inventory for uranium, thorium, and potassium. Heat does not explain extinct daughter correlations.
-2. Genesis 1:9 watery-Earth initialization remains strong for terrestrial reservoir architecture. Genesis 1:9 does not explain meteorite extinct-nuclide chronology.
+2. Genesis 1:9 initialization addresses terrestrial reservoir architecture, amount accounting owed. Genesis 1:9 does not explain meteorite extinct-nuclide chronology.
 3. Day 4 asynchronous deployment becomes load-bearing for cosmic isotope history inside DFM. Synchronization model quality now controls programme credibility on extinct nuclides.
 4. Public claims must separate terrestrial historical age, cosmic retrodictive age, and material provenance. Conflation invites valid objection.
 5. Next discriminator work: initial-ratio heterogeneity, Earth-Moon tungsten similarity, irradiation products, and cross-system event ordering under asynchronous deployment.
