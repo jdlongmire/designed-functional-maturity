@@ -1,0 +1,62 @@
+# Comparative Model Ledger: Single-Clock Naturalism and Designed Functional Maturity
+
+Version 0.1, 2026-12-28. Human-Curated, AI-Enabled.
+Status: draft for JD review. Advisor verification of Work Package 012 package in flight, session 3b50ce1337054ba9.
+
+## Purpose
+
+Both models carry open issues. Ledger prevents two errors: counting rival open issues while hiding own open issues, and stacking auxiliaries without inventory accounting. Each observation gets one row. Each model states account, open burden, and discriminator that could move row.
+
+Models compared:
+
+1. Single-clock naturalism: cosmic and terrestrial clocks share one continuous history; Earth age near 4.54 billion years; water delivered and recycled; geology predominantly gradual with local catastrophe.
+2. Designed Functional Maturity (DFM): finely tuned initial watery Earth; terrestrial age 50,000 to 60,000 years; Genesis 1:9 reservoir partition and Pangea production; initial radiogenic heat budget; Day 4 asynchronous cosmic deployment and synchronization boundary; global catastrophic Flood; ordinary decay; accelerated decay declined auxiliary A-002.
+
+## Accounting rules
+
+1. Symmetric burden: auxiliary cost counted same way on both sides.
+2. No stacking: accelerated decay, functional initialization, Flood redistribution, and relativistic clock difference cannot each claim same daughter inventory without quantitative partition.
+3. Capacity is not inventory. Compatibility is not explanation. Permission is not prediction.
+4. Status vocabulary: Earned (independent constraint plus held-out structure), Plausible (coherent mechanism, quantitative closure open), Open (named burden, no closure yet), Strained (quantitative tension under stated assumptions), Declined (auxiliary rejected by programme).
+5. Severity: load-bearing (model claim fails without closure), material (claim weakens), local (bounded anomaly).
+6. Discriminator must be statable before result is known.
+
+## Ledger
+
+| ID | Observation | Single-clock naturalism account / burden | DFM account / burden | Discriminator |
+|---|---|---|---|---|
+| L-01 | Multi-system concordance across decay constants | Traversed time generates decay-constant-indexed covariance. Earned as generative mechanism. Burden: shared calibration and selection effects must stay audited. | Inherited cosmic decay plus functional initialization plus synchronization. Open, load-bearing: no age-independent generator yet derives terrestrial slope structure without age surrogate. | Held-out isotope relation predicted from independent constraints; concordance prevalence audit with discordant results retained. |
+| L-02 | Extinct nuclides, former live parents now absent | Early Solar System decay over millions of years. Earned for cosmic material. | Genuine decay inside Day 4 cosmic domain, processed material inherited at boundary. Plausible, load-bearing synchronization burden. | Boundary signature separating inherited cosmic decay from single-clock continuity. |
+| L-03 | Earth formation age anchor | Meteorite lead-lead plus terrestrial lead ores; no surviving original crust dated directly. Plausible with shared-reservoir assumption. | Extraterrestrial retrodictive age accepted as cosmic history; terrestrial historical age requires synchronization warrant. Plausible. | Independent terrestrial formation-age measurement, if ever available. |
+| L-04 | Water origin inside snow line | Delivery from colder regions, retention in nominally dry minerals, chemical production, or mixture. Open, material: source proportions must match hydrogen, nitrogen, noble gases jointly. | Initial watery Earth; water is architecture, not late delivery. Plausible; initial inventory partition quantitative closure open. | Joint isotope fingerprint closure under one delivery history versus boundary inheritance account. |
+| L-05 | Deep mantle water, wet transition zone | Subduction recycling plus transition-zone storage; locally wet regions near slabs. Plausible locally, Strained globally if inventory is multi-ocean and widespread. | Pangea initialization partitions water deep; Flood subduction emplaces more. Massive deep water unsurprising. Plausible; partition fraction open. | Global conductivity and hydration mapping away from slabs; water content against slab geometry. |
+| L-06 | Surface ocean plus exposed land balance | Net subduction and degassing flux must preserve ocean and land over billions of years. Strained under large mantle inventory; primordial isolated storage then required. | Initial partition sets surface, crustal, mantle reservoirs inside functional envelope. Plausible; Flood sink accounting open. | Reservoir inventory table with uncertainty; flux audit past arc dehydration. |
+| L-07 | Early escape to space, xenon and deuterium fractionation | Hydrodynamic escape removes 0.13 to 2 oceans in published estimates while ocean survives. Open, material. | Early escape assigned to Day 4 cosmic account; terrestrial internal model carries negligible modern escape across 50,000 to 60,000 years. Plausible at boundary. | Joint deuterium, xenon, nitrogen, water inventory under one escape history. |
+| L-08 | Radiogenic heat and functioning interior | Parent inventory decays over deep time, heat drives convection and dynamo. Earned qualitatively; thermal history details open. | Initial radiogenic heat budget under ordinary decay; water budget buffers and exports. Plausible; parent inventory derivation open. | Heat-flow, mantle temperature, dynamo history joint closure. |
+| L-09 | Pangea and continental architecture | Assembly by collision, breakup by plate tectonics over hundreds of millions of years. Plausible; driving forces and rates debated. | Special geo-thermal production of initial land architecture, Flood breakup and redistribution. Open, load-bearing for Flood mechanics. | Pre-Flood relief, basin volume, plate velocity, heat dissipation, sediment volume in one balance. |
+| L-10 | Heliosphere, solar governance, cosmogenic boundary | Solar wind and heliosphere evolve with Sun over billions of years. Plausible. | Day 4 heliosphere initialization joins shielding, seasons, tidal coupling, cosmogenic boundary. Plausible; onset signature open. | Cosmogenic isotope boundary signature distinct from gradual solar evolution. |
+| L-11 | Discordant isochrons, excess argon, known-young lava anomalies | Open-system behavior, inheritance, mixing, closure differences. Plausible case by case; generic dismissal not earned. | Initialization sensitivity plus Flood redistribution. Plausible case by case; generic claim not earned. | Primary-source objection register with sample-level event and closure analysis. |
+| L-12 | Helium retention in zircons | Thermal history, diffusion populations, denominator and boundary conditions disputed. Open, local to material. | Ordinary decay plus initialization; RATE accelerated-decay reading declined. Open until primary-source audit closes. | Independent diffusion and thermal-history replication on same samples. |
+| L-13 | Carbon-14 in coal and diamond | Contamination, accelerator background, in-situ production. Plausible; blank accounting must stay sample-level. | Flood burial inside 50,000 to 60,000 year terrestrial frame makes residual carbon-14 unsurprising in principle. Plausible; production and contamination partition open. | Blank-controlled replication with sample-size dependence reported. |
+| L-14 | Earth-Moon tungsten similarity | Giant impact plus equilibration or late veneer accounting. Open, material. | Boundary material transfer must model similarity without importing single-clock chronology. Open, load-bearing for synchronization. | Quantitative transfer model with held-out isotope prediction. |
+| L-15 | Initial-ratio heterogeneity, aluminum-magnesium and related systems | Nebular heterogeneity and incomplete mixing. Plausible; exact chronology weakened. | Cosmic deployment heterogeneity inherited at boundary. Plausible; distribution derivation open. | Spatial heterogeneity map predicted before new sample classes measured. |
+| L-16 | Functional coupling: water, heat, land, atmosphere, heliosphere, isotopes jointly specified | Emergent outcome of delivery, retention, tectonics, climate feedback across deep time. Open at joint-closure level. | Finely tuned initial specification inside robust functional envelope. Plausible as programme claim; joint quantitative envelope open. | Joint compatibility envelope with adverse outcomes specified in advance. |
+| L-17 | Flood-scale geology versus gradual stratigraphy | Stratigraphic order, ash-bed dating, fossil succession under deep time. Earned as ordering system; absolute tie rests on L-01 and L-03. | Global catastrophic Flood reorganizes initialized architecture. Open, load-bearing: mass, energy, sediment, discordance ordering. | Flood mass-energy balance plus predicted discordance and sediment ordering. |
+| L-18 | Explanatory terminus | Brute fact, laws, initial conditions accepted without agent ground. Open at foundation level. | Regularity grounded in agent uncaused, non-contingent, logical, informational, action-oriented. Programme commitment; public argument burden separate. | Comparative completeness argument, not laboratory discriminator. |
+
+## Balance reading, version 0.1
+
+Single-clock naturalism earns strongest rows where traversed time itself is generator: L-01 concordance, L-02 extinct nuclides in cosmic material, L-17 stratigraphic ordering. Open and strained rows cluster at joint closure: water origin, deep inventory, surface-land balance, early escape, Earth-Moon similarity, functional coupling.
+
+DFM earns no row yet at Earned status under ledger rules. Strongest rows are Plausible with named closure work: watery Earth architecture, deep water expectation, escape assignment to cosmic account, ordinary decay retention. Load-bearing open rows: L-01 terrestrial concordance generator, L-02 synchronization boundary, L-09 and L-17 Flood mechanics, L-14 Earth-Moon transfer.
+
+Ledger verdict: naturalism leads on historical isotope generation; DFM leads on initial-condition expectation for watery Earth; neither model closes joint account. Public claim discipline follows row status, not programme preference.
+
+## Next ledger work
+
+1. Advisor verdict integration after session 3b50ce1337054ba9 returns.
+2. Primary-source objection register feeding L-11, L-12, L-13.
+3. Flood quantitative accounting feeding L-09, L-17, L-06.
+4. Reservoir inventory table feeding L-05, L-06, L-07.
+5. Synchronization transfer model feeding L-02, L-14, L-15.
+6. Concordance prevalence audit feeding L-01.
