@@ -80,3 +80,5 @@ Repository index entry, JD 2026-12-28: active research around potential white ho
 JD ruling 2026-12-28: Assign meteorite and lunar ages to Day 4. Terrestrial inheritance before Day 3 unchanged. Hard core six ordinary terrestrial days unchanged. Day 4 duration open accounting item, assignment prices nothing, no concordance credit until independently constrained. Cosmic clock timing ruled: none until Day 4.
 
 JD ruling 2026-12-28: There is no cosmic clock until day 4 all previous days are standard terrestrial. Extinct-nuclide signatures inherited in inventory assembled Days 1 to 3, accounting sits initial specification, burden named. Meteorite lunar Day 4 aligned cosmic clock start. Day 4 duration open, stipulation cost, no credit until independently constrained.
+
+JD refinement 2026-12-28: synchronization at the end of Day 4. Days 1 to 4 standard terrestrial, couple of days terrestrial-only window between assembly and synchronization. Tungsten neodymium xenon signatures specified initial inventory, source open burden, baseline two rules standing unmet cost visible.
