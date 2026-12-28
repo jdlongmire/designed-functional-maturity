@@ -219,3 +219,7 @@ Rationale. Under the severe-test rule, an auxiliary that has met an adverse test
 ## Primary-source objection register
 
 [Primary-source objection register](WP-012/primary-source-objection-register.md) version 0.1 filed 2026-12-28 at JD direction: seven entries, helium retention, carbon-14 in coal and diamond, polonium radiohalos, Bass Rapids and Brahma discordant isochrons, Mount St. Helens excess argon. Observation separated from RATE accelerated-decay interpretation, declined auxiliary A-002. Feeds comparative ledger rows L-11, L-12, L-13.
+
+## Flood quantitative accounting
+
+[Flood quantitative accounting](WP-012/flood-quantitative-accounting.md) version 0.1 filed 2026-12-28 at JD direction: seven entries, helium retention, carbon-14 in coal and diamond, polonium radiohalos, Bass Rapids and Brahma discordant isochrons, Mount St. Helens excess argon. Observation separated from RATE accelerated-decay interpretation, declined auxiliary A-002. Feeds comparative ledger rows L-11, L-12, L-13.
