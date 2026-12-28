@@ -39,3 +39,5 @@ Credibility roadmap phases 0 to 7 in repository: claim-scope locking, minimal co
 ## Ledger disposition
 
 L-09 Pangea and L-17 Flood geology remain Open, load-bearing. Mechanism plausibility credited as retrodictive fit under ledger rule 7. Quantitative closure owed items named, accounting follows hypothesis, hypothesis legitimacy not graded by accounting age.
+
+JD rulings 2026-12-28: ocean floor origin open High burden both positions, seafloor heat near 600 terawatts versus 47 terawatts named burden; deep slabs created ballast aligned Flood paper, package aligned to geology line of record.

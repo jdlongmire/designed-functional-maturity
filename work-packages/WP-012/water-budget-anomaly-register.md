@@ -54,7 +54,7 @@ Discriminator: exposed-land history joined to mantle inventory and net flux.
 Observation: transition zone locally wet; geophysical summaries estimate upper mantle near 0.04 ocean, transition zone 0.2 to 1 ocean, lower mantle under 2 oceans; wider literature estimates span 0.5 to 15 oceans.
 Naturalistic account: subduction recycling plus primordial storage.
 Strain: storage capacity often reported as inventory; global amount remains model dependent.
-Biblical Christian Designism expectation: deep water through Pangea partition plus Flood subduction emplacement, slabs Flood-emplaced, amount owed.
+Biblical Christian Designism expectation: deep water through Pangea partition plus Flood subduction emplacement, slabs created ballast, amount owed.
 Status: Open.
 Discriminator: global conductivity and seismic mapping away from slabs.
 
