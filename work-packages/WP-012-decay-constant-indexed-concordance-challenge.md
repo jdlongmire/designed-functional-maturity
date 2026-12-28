@@ -1,6 +1,6 @@
 # WP-012: Decay-Constant-Indexed Concordance Challenge
 
-**Status:** Deferred — captured, not executed  
+**Status:** Active - formal identifiability note version 0.1 filed 2026-12-28  
 **Parent:** DFM Research Programme  
 **Depends on:** WP-008 through WP-011
 
@@ -10,7 +10,7 @@ Formalize the central mathematical problem exposed by the U-Pb and Rb-Sr severe 
 
 > Can a genuinely non-temporal common initialization generator produce concordant radiogenic relationships across isotope systems with distinct measured decay constants without containing a latent parameter mathematically equivalent to elapsed time?
 
-This WP records the challenge for later execution. It does not presume that such a generator exists.
+JD activated WP-012 on 2026-12-28. Activation does not presume that such a generator exists. Formal note: [WP-012/formal-identifiability-note.md](WP-012/formal-identifiability-note.md).
 
 ## 1. Problem statement
 
@@ -183,9 +183,16 @@ The programme records the dependency rather than adding unconstrained auxiliarie
 
 ## 10. Current disposition
 
-**Captured for later execution.**
+**Active.** JD direction, 2026-12-28, following the radiometric concordance assumption decomposition.
 
-The radiometric workstream has reached a natural formal checkpoint. Further execution should occur only after programme-level reprioritization confirms that this is the highest-value next investment for DFM.
+Formal identifiability note version 0.1 is filed at [WP-012/formal-identifiability-note.md](WP-012/formal-identifiability-note.md). Outcome classification is B plus C with a physical-interpretation limit:
+
+1. Exact concordance factors through a scalar coordinate mathematically equivalent to retrodictive duration.
+2. Isotope ratios alone cannot identify provenance of that coordinate.
+3. No independent non-temporal generator has yet passed age-surrogate screening.
+4. Orderly-marker language retains logical compatibility and theological permissibility, without empirical explanation status for concordance.
+
+Remaining work: advisor verification, extinct-nuclide and non-heat-system severe tests, full-covariance dataset treatment, and primary-source objection register.
 
 ## Re-entry criterion (adopted 2026-10-06)
 

@@ -17,7 +17,7 @@ Systematic development track for the Designed Functional Maturity (DFM) research
 | [WP-009](WP-009-common-radiogenic-initialization-generator.md) | Common Radiogenic Initialization Generator | Generator architecture + candidate matrix + age-surrogate test | Executed — baseline |
 | [WP-010](WP-010-source-reservoir-isotopic-architecture.md) | Source-Reservoir Isotopic Architecture and Mass-Balance Model | Coupled reservoir model + complexity metric | Executed — baseline |
 | [WP-011](WP-011-rb-sr-isochron-severe-test.md) | Rb-Sr Isochron Severe Test | Isochron decomposition + slope discriminator | Executed — baseline |
-| [WP-012](WP-012-decay-constant-indexed-concordance-challenge.md) | Decay-Constant-Indexed Concordance Challenge | Formal identifiability challenge across isotope systems | Deferred — captured, not executed |
+| [WP-012](WP-012-decay-constant-indexed-concordance-challenge.md) | Decay-Constant-Indexed Concordance Challenge | Formal identifiability challenge across isotope systems | Active - formal identifiability note version 0.1 filed 2026-12-28 |
 | [WP-013](WP-013-hard-core-phased-deployment-and-provenance.md) | Hard-Core Tuning: Phased Deployment and Provenance | Programme charter + README + flagship + roadmap tuning | Executed |
 | [WP-014](WP-014-objections-and-responses-register.md) | Objections and Responses Register | Canonical OAR register + governance rules | Executed |
 | [WP-015](WP-015-symmetric-evidential-standard.md) | Symmetric Evidential Standard | Comparative epistemology + OAR burden-symmetry governance | Executed |
