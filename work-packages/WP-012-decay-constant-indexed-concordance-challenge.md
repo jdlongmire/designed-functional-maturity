@@ -194,6 +194,8 @@ Formal identifiability note version 0.1 is filed at [WP-012/formal-identifiabili
 
 Remaining work: advisor verification, extinct-nuclide and non-heat-system severe tests, full-covariance dataset treatment, and primary-source objection register.
 
+Initialized Earth-system research note filed at [WP-012/initialized-earth-system.md](WP-012/initialized-earth-system.md): finely tuned initial watery Earth, Genesis 1:9 geo-thermal initialization, Pangea production, Day 4 heliosphere initialization, and Flood reorganization. Massive subducted water is an expected result of Pangea initialization plus catastrophic Flood subduction.
+
 ## Re-entry criterion (adopted 2026-10-06)
 
 Triggers. WP-012 moves from Deferred to Active when the first of these occurs:
