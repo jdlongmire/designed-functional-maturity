@@ -137,3 +137,7 @@ Heterogeneity challenges precision. Magnesium-isotope work argues initial alumin
 ## Advisor revision 2026-12-28
 
 Corrections X1 to X7 applied, terrestrial decision held open. Silver-107/silver-109 variation in iron meteorites runs 1.09 to 9.2, eightfold; smallness argument withdrawn, functional necessity argument restated on correlation structure. Terrestrial record added: Isua tungsten-182 excesses to about 21 parts per million, neodymium-142 anomalies about -10 to +15 parts per million, mantle xenon-129 excess, samarium-146 added to system list. Routes added: inherited correlations mixed before object formation; live parents below canonical abundance requires ruling. Extinction requirement set from detection limit, illustrative 10^-14 gives about 32 half-lives. Live iron-60 influxes and plutonium-244 in deep-sea deposits listed as open burden. Chondrule lead-lead versus aluminum-magnesium disagreement and reconciliation literature both reported. Iron-60 remaining fraction 0.9843.
+
+## JD ruling 2026-12-28: inheritance before Day 3
+
+Terrestrial signals ruled inheritance before Day 3: Isua tungsten and neodymium, mantle xenon-129, related signatures arrive in processed inventory assembled Days 1 to 3. Deep-sea iron-60 and plutonium-244 remain open burden, influx timing account owed.

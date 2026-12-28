@@ -130,3 +130,7 @@ Discriminator: joint deuterium, xenon, nitrogen, and water inventory under one e
 ## Advisor revision 2026-12-28
 
 Corrections W1, W2, W4, W5, W6 applied; W3 held for JD ruling. Strongest public claim withdrawn, replaced: origin, amount, distribution of Earth water remain open research questions; Designed Functional Maturity proposes initial specification and has not yet derived quantities. Status labels defined and applied symmetrically; stipulated not derived marked where applicable. Enstatite hydrogen retention credited: Piani and others 2020, material could supply at least three oceans. Flood heat burden numbered: present ocean floor formation and cooling during Flood releases about 6.5 x 10^28 joules, about 18 times ocean boil-away heat, about 80 watts per square meter spread over 50,000 years; heat-removal mechanism missing, order-of-magnitude estimate. Source years and links required per entry in next revision.
+
+## JD ruling 2026-12-28: inheritance before Day 3
+
+Early escape split assignment ruled: cosmic escape inherited in material before Day 3, terrestrial atmospheric xenon evolution after boundary inside terrestrial accounting. W-003 and W-011 burdens restated accordingly, quantitative xenon account owed.
