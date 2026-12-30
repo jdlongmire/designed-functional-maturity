@@ -1,6 +1,6 @@
 # 8. Candidate prediction register, version 0.3
 
-Exploratory. Existing anomalies motivated these questions. No sky data have been tested or reserved. No empirical prediction is registered as confirmed.
+Exploratory agenda. No empirical thresholds have been frozen. Existing anomalies motivated these questions. No sky data have been tested or reserved. No empirical prediction is registered as confirmed.
 
 | ID | Dependency | Proposed discriminant | What would count against it |
 |---|---|---|---|
@@ -42,6 +42,21 @@ P9 uses the same viable set as P8. P13 and P5 share structure data. P14 depends 
 | P20 | M5–M10 | Residual survival. Scale-dependent transfer from early circulation to late signatures across tracers | Survival or attenuation falls outside the predicted band in a powered holdout |
 
 P17–P19 test reconstruction or feasibility. P20 can become prospective after a transfer calculation and a dated precommitment. P17 and P18 reuse CMB data. P20 must account for shared P1, P2, P12–P14 and P16 evidence. [Remodeling and evidence ledger](16-remodeling.md) · [Metric and test design](17-core-geometry.md)
+
+## Failure gates, with P19 first
+
+The [F1–F9 rules](09-falsifiability.md) apply jointly. These are routing rules only. No observational score or power calculation exists.
+
+| Candidate | Required gates |
+|---|---|
+| **P19 (first)** | F1–F7 and F9. First show admissible matching and independently paired clocks. A ratio above the [static-shell cap](20-static-shell.md) excludes that class. |
+| **P1, P2, P14** | F1, F5, F8, F9 |
+| **P3, P4, P6, P16** | F1, F2, F4, F8, F9 |
+| **P5, P12, P13, P17, P18** | F1, F4, F8, F9 |
+| **P7** | F3, F5, F6, F7, F9 |
+| **P8–P11** | F9 and all gates inherited from each included objective |
+| **P15** | F4, F8, F9 |
+| **P20** | F1, F4, F5, F6, F8, F9 |
 
 ## First prospective comparison
 

@@ -1,0 +1,11 @@
+--- simulations/test_control.py
++++ simulations/test_control.py
+@@ -21,7 +21,7 @@
+             self.assertGreater(count,0)
+             self.assertLess(abs(q-1/math.sqrt(2)),1e-10)
+             self.assertEqual(det,16)
+-            self.assertAlmostEqual(measure(n,1,0,1)[1],1,places=10)
++            self.assertEqual(measure(n,1,0,1)[1],1)
+ 
+     def test_spin_reversal(self):
+         self.assertAlmostEqual(measure(12,1,-2,3)[1],measure(12,1,2,3)[1])

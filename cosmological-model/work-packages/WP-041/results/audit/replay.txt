@@ -1,0 +1,28 @@
+patching file simulations/test_control.py
+...F..
+======================================================================
+FAIL: test_resolutions (test_control.Controls.test_resolutions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmp.0nLOgQfS0R/simulations/test_control.py", line 24, in test_resolutions
+    self.assertEqual(measure(n,1,0,1)[1],1)
+AssertionError: 1.0000000000000002 != 1
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+FAILED (failures=1)
+patching file simulations/test_isolated.py
+.....F
+======================================================================
+FAIL: test_g0_midpoint_stress_followup (test_isolated.Isolated.test_g0_midpoint_stress_followup)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmp.0nLOgQfS0R/simulations/test_isolated.py", line 83, in test_g0_midpoint_stress_followup
+    self.assertAlmostEqual(rho8+pt8,-.84674072265625)
+AssertionError: -0.845947265625 != -0.84674072265625 within 7 places (0.00079345703125 difference)
+
+----------------------------------------------------------------------
+Ran 6 tests in 5.206s
+
+FAILED (failures=1)
